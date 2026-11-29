@@ -69,7 +69,7 @@ def head(title, desc, path, depth, og_image=None, og_type="website", extra_ld=No
 POSTS = [
 dict(
 slug="gta-6-pc-release-date",
-updated="2026-11-26",
+updated="2026-11-29",
 short="When on PC?",
 title="When Is GTA 6 Coming to PC? Release Date Status (November 2026)",
 h1="When is GTA 6 coming to PC?",
@@ -78,7 +78,7 @@ kicker="Release date",
 lede="GTA 6 launched on consoles on November 19, 2026. PC players are still waiting, and Rockstar hasn't said for how long. Here's everything that's actually known.",
 img_alt="GTA 6 PC release date status graphic showing the reported Q1 2027 window",
 tldr="There is <strong>no official GTA 6 PC release date</strong>. Rockstar has only released the game on PS5 and Xbox Series X|S. A GamesBeat report from October 2026 says Rockstar is aiming for <strong>the first quarter of 2027</strong>, but Rockstar hasn't confirmed it.",
-faq=[("When is GTA 6 coming to PC?", "There is no official date. Rockstar has only announced GTA 6 for PlayStation 5 and Xbox Series X|S. A GamesBeat report from October 13, 2026 says Rockstar is aiming for the first quarter of 2027, but Rockstar has not confirmed it."), ("What did Take-Two say about a PC version on November 9?", "On the November 9, 2026 earnings call, chief executive Strauss Zelnick was asked about PC and other platforms and said information about new versions always comes from Take-Two's labels, meaning Rockstar. He gave no date and announced nothing."), ("Could the leak bring the PC version forward?", "Some commentators in South Korea have suggested the Xbox build leak could push Rockstar to release the PC version earlier, but that is speculation. Nothing official supports it, and Take-Two's release table through March 2027 lists no PC version."), ("Is the Q1 2027 window reliable?", "It is the most specific window in circulation, from four anonymous industry sources cited by GamesBeat, and the outlet stood by it in a November 18 update. It is still a report, not an announcement, and GTA 6 has already slipped twice."), ("Where will the PC date be announced?", "Rockstar announces release dates on the Rockstar Newswire and its official social accounts. Store pages on Steam, the Epic Games Store and the Rockstar Games Launcher usually appear around the same time.")],
+faq=[("When is GTA 6 coming to PC?", "There is no official date. Rockstar has only announced GTA 6 for PlayStation 5 and Xbox Series X|S. A GamesBeat report from October 13, 2026 says Rockstar is aiming for the first quarter of 2027, but Rockstar has not confirmed it."), ("What did Take-Two say about a PC version on November 9?", "On the November 9, 2026 earnings call, chief executive Strauss Zelnick was asked about PC and other platforms and said information about new versions always comes from Take-Two's labels, meaning Rockstar. He gave no date and announced nothing."), ("Could the leak bring the PC version forward?", "Some commentators in South Korea have suggested the Xbox build leak could push Rockstar to release the PC version earlier, but that is speculation. Nothing official supports it, and Take-Two's release table through March 2027 lists no PC version."), ("Is the Q1 2027 window reliable?", "It is the most specific window in circulation, from four anonymous industry sources cited by GamesBeat, and the outlet stood by it in a November 18 update. It is still a report, not an announcement, and GTA 6 has already slipped twice."), ("Where will the PC date be announced?", "Rockstar announces release dates on the Rockstar Newswire and its official social accounts. Store pages on Steam, the Epic Games Store and the Rockstar Games Launcher usually appear around the same time."), ("What has Take-Two said about PC over time?", "In February 2025, chief executive Strauss Zelnick told IGN that Rockstar historically starts with some platforms before moving to others. On the May 2026 earnings call he said virtually all hit titles end up on all platforms over time. On the November 9, 2026 call he said new versions are announced by Rockstar. None of that is a PC announcement or a date."), ("Can I pre-order GTA 6 on PC?", "No. There is no Steam page, no Epic Games Store listing, no Rockstar Games Launcher listing and no pre-order for a PC version, because no PC version has been announced. Any site selling a GTA 6 PC pre-order, key or early access download is fake."), ("Will the PC version be worth the wait?", "On Rockstar's record, yes. Its PC versions have arrived with unlocked frame rates, higher resolution support, ultrawide screens and extra graphics settings. None of that is confirmed for GTA 6, and no PC system requirements have been published, so do not buy hardware based on lists claiming to show the official specs.")],
 body="""
 <h2>What Rockstar has officially said</h2>
 <p>Rockstar has only ever announced GTA 6 for PlayStation 5 and Xbox Series X|S. The game went through two delays before it shipped: first from 2025 to May 26, 2026, then to November 19, 2026, when it finally launched on both consoles.</p>
@@ -100,6 +100,11 @@ body="""
 <p>On October 13, 2026, GamesBeat reported that Rockstar plans to bring GTA 6 to PC in the first three months of 2027. The outlet cited four industry sources who asked not to be named. Rockstar didn't comment on the report.</p>
 <p>That makes Q1 2027 the most specific window in circulation. Treat it as a strong rumor, not a date. Plans like this can move, and GTA 6 has already slipped twice.</p>
 
+<h2>What Take-Two has said, from the start</h2>
+<p>Rockstar itself has said nothing in public about a PC version. Every on the record statement comes from Take-Two, and the message has been the same for almost two years: consoles first, no PC date.</p>
+<p>In February 2025, Take-Two chief executive Strauss Zelnick told IGN that Rockstar historically starts with some platforms before moving to others, and that the company had announced GTA 6 for console only so far. On the May 2026 earnings call he added that virtually all hit titles end up on all platforms over time, while repeating that Rockstar had announced GTA 6 for console only so far. On the November 9, 2026 call he deferred PC questions to Rockstar, saying news about new versions will always come from the company's labels.</p>
+<p>Read together, the quotes say three things. First, a PC version has never been ruled out. Second, nobody has announced one. Third, when it is announced, the announcement will come from Rockstar, not from Take-Two's earnings call. Zelnick has also said that PC is becoming more important to Take-Two over time, and that the company expects PC to keep growing as a share of its business. That is a statement about the company's direction, not a date for this game, but it is consistent with a PC version arriving when Rockstar is ready rather than never arriving at all.</p>
+
 <h2>What Rockstar's history suggests</h2>
 <p>Rockstar has a long habit of launching on consoles first and bringing the PC version later. Here's how long PC players waited for its last three big releases:</p>
 <div class="table-wrap"><table>
@@ -112,8 +117,16 @@ body="""
 <figure class="hero-img"><img src="../../assets/blog/rockstar-pc-wait-times.jpg" alt="Chart of how long Rockstar PC versions took after console launch: GTA IV about 7 months, GTA V about 19 months, Red Dead Redemption 2 about 13 months" width="1280" height="720" loading="lazy"><figcaption>Graphic: GTA6 PC, based on each game's console and PC release dates</figcaption></figure>
 <p>If the Q1 2027 report is right, this would be the shortest console-to-PC gap Rockstar has ever had. If Rockstar sticks to its usual pattern, late 2027 is more likely.</p>
 
+<h2>Why the launch numbers make a PC version likely</h2>
+<p>Take-Two reported on November 20, 2026 that GTA VI took 3.79 billion dollars in day one retail sales, with 32.5 million copies sold before release, and a Metacritic score of 99 out of 100. The company called it the biggest entertainment launch in history, in any medium. The Wall Street Journal, CNN and GameSpot all reported the same figures from the same announcement.</p>
+<p>Those numbers matter for the PC question in two ways. First, they show the audience is there: 32.5 million people bought the game before it was even out, and the PC audience is a large part of the market Rockstar has not reached yet. Second, they show why Rockstar can afford to take its time. A launch this big does not need a PC version to succeed, and Rockstar has always preferred to ship a polished PC version late rather than a rushed one early. The commercial case for a PC version is stronger than ever, but a commercial case is not a date.</p>
+
 <h2>Where the announcement will come from</h2>
 <p>Rockstar announces release dates on the <a href="https://www.rockstargames.com/newswire" rel="noopener">Rockstar Newswire</a> and its official social accounts. Store pages on Steam, the Epic Games Store and the Rockstar Games Launcher usually appear around the same time.</p>
+
+<h2>What does not exist yet</h2>
+<p>It is worth listing what a real PC launch would look like, because none of it exists today. There is no Steam page for GTA 6. There is no Epic Games Store listing. There is no Rockstar Games Launcher listing. There is no pre-order, no price, no system requirements and no file size for PC. Our <a href="../gta-6-pc-steam/">Steam report</a> covers a suspicious app page that appeared and was not Rockstar's game, and our <a href="../gta-6-pc-price/">price guide</a> explains what PC might cost once a version is announced.</p>
+<p>When Rockstar does announce a PC version, the announcement will be on Rockstar's own channels, and it will come with a date, a price and a store page at the same time or shortly after. Until then, the only honest answer is that there is no date, and the only serious window in circulation is an unconfirmed report pointing to early 2027. If you want to be told the moment that changes, the places to watch are Rockstar's newswire and Take-Two's earnings calls, in that order.</p>
 
 <h2>Be careful with "GTA 6 PC download" sites</h2>
 <p>A leaked Xbox build started circulating around the console launch, and sites offering GTA 6 PC downloads, installers or "ports" followed right behind it. There is no legitimate way to play GTA 6 on PC yet. Those downloads are at best unofficial and at worst malware. We cover this in more detail in our <a href="../gta-6-pc-leak/">GTA 6 PC leak explainer</a>.</p>
@@ -135,6 +148,7 @@ body="""
 <tr><td>November 9, 2026</td><td>Take-Two earnings call: Strauss Zelnick says new versions are announced by Rockstar, gives no PC date</td><td>Official, no news</td></tr>
 <tr><td>November 18, 2026</td><td>GamesBeat updates its report and keeps the Q1 2027 window</td><td>Report repeated</td></tr>
 <tr><td>November 19, 2026</td><td>GTA 6 launches on PS5 and Xbox Series X|S. No PC announcement</td><td>Official</td></tr>
+<tr><td>November 20, 2026</td><td>Take-Two reports 3.79 billion dollars in day one retail sales and 32.5 million copies sold before release, the biggest entertainment launch in history</td><td>Official, no PC news</td></tr>
 <tr><td>November 25, 2026</td><td>Chosun Biz and Aju Press suggest the leaked Xbox build could push Rockstar to release on PC sooner</td><td>Speculation</td></tr>
 <tr><td>Early February 2027 (expected)</td><td>Take-Two's next earnings call, the next official checkpoint</td><td>Watch this</td></tr>
 </table></div>
@@ -165,6 +179,12 @@ body="""
 <p>It is the most specific window in circulation, from four anonymous industry sources cited by GamesBeat, and the outlet stood by it in a November 18 update. It is still a report, not an announcement, and GTA 6 has already slipped twice.</p>
 <h3>Where will the PC date be announced?</h3>
 <p>Rockstar announces release dates on the Rockstar Newswire and its official social accounts. Store pages on Steam, the Epic Games Store and the Rockstar Games Launcher usually appear around the same time.</p>
+<h3>What has Take-Two said about PC over time?</h3>
+<p>In February 2025, chief executive Strauss Zelnick told IGN that Rockstar historically starts with some platforms before moving to others. On the May 2026 earnings call he said virtually all hit titles end up on all platforms over time. On the November 9, 2026 call he said new versions are announced by Rockstar. None of that is a PC announcement or a date.</p>
+<h3>Can I pre-order GTA 6 for PC?</h3>
+<p>No. There is no Steam page, no Epic Games Store listing, no Rockstar Games Launcher listing and no pre-order for a PC version, because no PC version has been announced. Any site selling a GTA 6 PC pre-order, key or early access download is fake.</p>
+<h3>Will the PC version be worth the wait?</h3>
+<p>On Rockstar's record, yes. Its PC versions have arrived with unlocked frame rates, higher resolution support, ultrawide screens and extra graphics settings. None of that is confirmed for GTA 6, and no PC system requirements have been published, so do not buy hardware based on lists claiming to show the official specs.</p>
 """,
 sources=[
 ("GamesBeat: Grand Theft Auto VI's PC release is slated for Q1 2027", "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/"),
@@ -177,6 +197,11 @@ sources=[
 ("Wccftech: Corsair CEO's early GTA 6 PC release hint looks prescient", "https://wccftech.com/corsair-ceo-gta-6-pc-release-hint-gamesbeat-q1-2027/amp/"),
 ("Hone: GTA 6 PC release date, November 9 earnings call", "https://hone.gg/blog/gta-6-pc-release-date"),
 ("Sixshore: Take-Two says GTA 6 pre-orders are far above its expectations", "https://sixshore.com/news/take-two-q2-fy27-gta6-preorders/"),
+("Wall Street Journal: Take-Two's Grand Theft Auto VI Hits Nearly $4 Billion in Sales on Launch Day", "https://www.wsj.com/business/media/take-twos-grand-theft-auto-vi-hits-nearly-4-billion-in-sales-on-launch-day-a1e35d15"),
+("CNN: GTA VI sales blew past $3 billion in its first day", "https://www.cnn.com/2026/11/20/media/gta-vi-launch-sales-numbers?cid=external-feeds_iluminar_meta"),
+("GameSpot: GTA 6's Astonishing $4 Billion Day One Includes 32.5 Million Copies Sold", "https://www.gamespot.com/articles/gta-6-hit-32-5-million-copies-sold-and-almost-4-billion-on-day-one/?utm_source=gamefaqs&utm_medium=partner&utm_content=news_module&utm_campaign=homepage"),
+("PortedGames: Is GTA 6 on PC? Out on Console, No PC Release Date Yet", "https://portedgames.com/gta-6-pc/"),
+("HappyGamer: Is GTA 6 on PC? What Rockstar and Take-Two Have Said", "https://happygamer.com/is-gta-6-on-pc-181811/"),
 ],
 ),
 dict(
@@ -410,6 +435,7 @@ from posts_daily_20261128_b4 import POSTS_DAILY_20261128_B4
 from posts_daily_20261128_b5 import POSTS_DAILY_20261128_B5
 from posts_daily_20261129_b1 import POSTS_DAILY_20261129_B1
 from posts_daily_20261129_b2 import POSTS_DAILY_20261129_B2
+from posts_daily_20261129_b3 import POSTS_DAILY_20261129_B3
 RELATED = {
     "gta-6-pc-release-date": ["gta-6-pc-vs-console", "rockstar-pc-ports-history", "gta-6-pc-price"],
     "gta-6-pc-launch": ["gta-6-pc-system-requirements", "gta-6-pc-price", "gta-6-pc-mods-fivem"],
@@ -420,7 +446,7 @@ RELATED = {
 for _p in POSTS:
     _p.setdefault("related", RELATED.get(_p["slug"], []))
 # Newest first, so the homepage and blog index lead with the latest news.
-POSTS = POSTS_DAILY_20261129_B2 + POSTS_DAILY_20261129_B1 + POSTS_DAILY_20261128_B5 + POSTS_DAILY_20261128_B4 + POSTS_DAILY_20261128_B3 + POSTS_DAILY_20261128_B2 + POSTS_DAILY_20261128_B1 + POSTS_DAILY_20261127_B5 + POSTS_DAILY_20261127_B4 + POSTS_DAILY_20261127_B3 + POSTS_DAILY_20261127_PORTWATCH + POSTS_DAILY_20261127_B2 + POSTS_DAILY_20261127_B1 + POSTS_DAILY_20261126_B5 + POSTS_DAILY_20261126_B4 + POSTS_DAILY_20261126_B3 + POSTS_DAILY_20261126_B2 + POSTS_DAILY_20261126_B1 + POSTS_DAILY_20261125_B5 + POSTS_DAILY_20261125_B3 + POSTS_DAILY_20261125_B2 + POSTS_DAILY_20261125_B1 + POSTS_DAILY_20261124_B5 + POSTS_DAILY_20261124_B4 + POSTS_DAILY_20261124_B3 + POSTS_DAILY_20261124_B2_MUSE + POSTS_DAILY_20261124_B1 + POSTS_DAILY_20261124_B2 + NEW2 + NEW + POSTS + POSTS2 + POSTS4 + POSTS_DAILY_20261123_B2 + POSTS_DAILY_20261123_B3 + POSTS_DAILY_20261123_B4 + POSTS_DAILY_20261123_B5
+POSTS = POSTS_DAILY_20261129_B3 + POSTS_DAILY_20261129_B2 + POSTS_DAILY_20261129_B1 + POSTS_DAILY_20261128_B5 + POSTS_DAILY_20261128_B4 + POSTS_DAILY_20261128_B3 + POSTS_DAILY_20261128_B2 + POSTS_DAILY_20261128_B1 + POSTS_DAILY_20261127_B5 + POSTS_DAILY_20261127_B4 + POSTS_DAILY_20261127_B3 + POSTS_DAILY_20261127_PORTWATCH + POSTS_DAILY_20261127_B2 + POSTS_DAILY_20261127_B1 + POSTS_DAILY_20261126_B5 + POSTS_DAILY_20261126_B4 + POSTS_DAILY_20261126_B3 + POSTS_DAILY_20261126_B2 + POSTS_DAILY_20261126_B1 + POSTS_DAILY_20261125_B5 + POSTS_DAILY_20261125_B3 + POSTS_DAILY_20261125_B2 + POSTS_DAILY_20261125_B1 + POSTS_DAILY_20261124_B5 + POSTS_DAILY_20261124_B4 + POSTS_DAILY_20261124_B3 + POSTS_DAILY_20261124_B2_MUSE + POSTS_DAILY_20261124_B1 + POSTS_DAILY_20261124_B2 + NEW2 + NEW + POSTS + POSTS2 + POSTS4 + POSTS_DAILY_20261123_B2 + POSTS_DAILY_20261123_B3 + POSTS_DAILY_20261123_B4 + POSTS_DAILY_20261123_B5
 BY_SLUG = {q["slug"]: q for q in POSTS}
 
 # Stable per-post dates. A post keeps its first publish date forever; "modified" only
