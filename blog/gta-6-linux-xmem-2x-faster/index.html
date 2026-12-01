@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Runs Twice as Fast on Linux: The VIctory-xmem Memory Trick Explained</title>
+<meta name="description" content="A Linux build called VIctory-xmem runs GTA 6 at 33 FPS where the same PC manages 16.5 FPS on Windows, by letting the graphics card read the game&#x27;s memory in place. It is one test, one scene, and still unofficial.">
+<link rel="canonical" href="https://gta6pc.buzz/blog/gta-6-linux-xmem-2x-faster/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="GTA6 PC">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA 6 Runs Twice as Fast on Linux: The VIctory-xmem Memory Trick Explained">
+<meta property="og:description" content="A Linux build called VIctory-xmem runs GTA 6 at 33 FPS where the same PC manages 16.5 FPS on Windows, by letting the graphics card read the game&#x27;s memory in place. It is one test, one scene, and still unofficial.">
+<meta property="og:url" content="https://gta6pc.buzz/blog/gta-6-linux-xmem-2x-faster/">
+<meta property="og:image" content="https://gta6pc.buzz/assets/blog/gta-6-linux-xmem-2x-faster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0f0b1e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="alternate" type="application/rss+xml" title="GTA6 PC news" href="https://gta6pc.buzz/feed.xml">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7088404924117690" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "GTA 6 Runs Twice as Fast on Linux: The VIctory-xmem Memory Trick Explained", "description": "A Linux build called VIctory-xmem runs GTA 6 at 33 FPS where the same PC manages 16.5 FPS on Windows, by letting the graphics card read the game's memory in place. It is one test, one scene, and still unofficial.", "image": ["https://gta6pc.buzz/assets/blog/gta-6-linux-xmem-2x-faster.jpg"], "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "GTA6 PC Editorial", "url": "https://gta6pc.buzz/about/"}, "publisher": {"@type": "Organization", "name": "GTA6 PC", "url": "https://gta6pc.buzz"}, "mainEntityOfPage": "https://gta6pc.buzz/blog/gta-6-linux-xmem-2x-faster/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gta6pc.buzz/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://gta6pc.buzz/blog/"}, {"@type": "ListItem", "position": 3, "name": "Release date & news", "item": "https://gta6pc.buzz/blog/topic/release-news/"}, {"@type": "ListItem", "position": 4, "name": "GTA 6 runs twice as fast on Linux, thanks to a memory trick", "item": "https://gta6pc.buzz/blog/gta-6-linux-xmem-2x-faster/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is VIctory-xmem?", "acceptedAnswer": {"@type": "Answer", "text": "VIctory-xmem is a Linux fork of the VIctory compatibility layer, built by developer lobomfz and public since November 28, 2026. It runs the leaked Xbox Series build of GTA 6 on Linux with a patched graphics driver, so the graphics card shares memory the way the Xbox does. Its GitHub page shows 422 stars and was last updated on November 30, 2026."}}, {"@type": "Question", "name": "How much faster is GTA 6 on Linux than on Windows?", "acceptedAnswer": {"@type": "Answer", "text": "In one test reported on December 1, 2026, the Linux build ran at 33 FPS while the Windows build ran at 16.5 FPS, on the same PC, the same Radeon graphics card and the same busy street. That is one tester and one scene, not an independent benchmark, and frame rates in this race always vary by scene."}}, {"@type": "Question", "name": "Why is it faster on Linux?", "acceptedAnswer": {"@type": "Answer", "text": "The Xbox uses unified memory, so its CPU and graphics card share one memory pool. A PC splits memory between system RAM and graphics card memory, so the compatibility layer copies data back and forth. VIctory-xmem uses a patched open-source Linux graphics driver to let the card read the game's memory where it sits, skipping the copy. Windows uses closed drivers and a different driver model, so the same change cannot simply be copied over."}}, {"@type": "Question", "name": "Does VIctory-xmem work on Nvidia graphics cards?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet in the main project, which targets AMD cards. A separate fork, VIctory-xmem-nvidia by CrumblePaste, is working on an Nvidia version, but no frame rate has been published for it."}}, {"@type": "Question", "name": "Can I download VIctory-xmem and play GTA 6?", "acceptedAnswer": {"@type": "Answer", "text": "The project ships no game files and needs a leaked Xbox dump of the game to run at all. There is no legitimate public download of GTA 6 for PC, and anything offered as one is either an unofficial experiment built on leaked files or a scam. Our <a href=\"../gta-6-pc-download-scams/\">fake download guide</a> explains how the fakes work."}}, {"@type": "Question", "name": "Does this mean the official GTA 6 PC version will run better on Linux?", "acceptedAnswer": {"@type": "Answer", "text": "No. Rockstar has announced no PC version at all, and no Linux version. The official PC version, when it comes, will be a native Windows game built for PC memory, not a console build running through a compatibility layer. This result says something about the unofficial port race, not about Rockstar's plans."}}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="../../" class="logo">GTA6<b>PC</b></a>
+  <div class="nav-links"><a href="../../" class="hide-sm">Home</a><a href="../../blog/" aria-current="page">Blog</a><a href="../../about/">About</a><a href="../../contact/" class="hide-sm">Contact</a></div>
+</div></nav>
+<main>
+<div class="narrow">
+  <div class="crumbs"><a href="../../">Home</a> / <a href="../">Blog</a> / <a href="../topic/release-news/">Release date & news</a></div>
+  <article>
+    <header>
+      <div class="eyebrow">Linux ports</div>
+      <h1 class="display">GTA 6 runs twice as fast on Linux, thanks to a memory trick</h1>
+      <div class="byline"><span>By <a href="../../about/">GTA6 PC Editorial</a></span><span>Published <time datetime="2026-12-01">December 1, 2026</time></span></div>
+      <p class="lede">Same PC, same graphics card, same busy street in GTA 6. On Windows, the unofficial port runs at 16.5 frames per second. On Linux, a build called VIctory-xmem runs it at 33. The difference is not a faster graphics card or a better CPU. It is a patched graphics driver that lets the card read the game's memory where it sits, instead of copying it first. Here is what the build does, why it only works on Linux for now, and why one test does not make Linux the way to play GTA 6.</p>
+    </header>
+    <figure class="hero-img"><img src="../../assets/blog/gta-6-linux-xmem-2x-faster.jpg" alt="GTA 6 on Linux poster showing VIctory-xmem at 33 FPS against 16.5 FPS on Windows" width="1600" height="900" onerror="this.closest('figure').remove()"><figcaption>Graphic: GTA6 PC</figcaption></figure>
+    <div class="tldr"><strong class="t">Short answer</strong>A video published December 1, 2026 reports that <strong>VIctory-xmem</strong>, a Linux fork of the VIctory project, runs GTA 6 at <strong>33 FPS on the same PC, graphics card and street where the Windows build manages 16.5 FPS</strong>. The trick is shared memory: a patched open-source graphics driver lets the card read the game's memory in place, the way the Xbox does, instead of copying it. The numbers come from <strong>one tester and one scene</strong> and have not been independently verified. The project has been public since Saturday, November 28, and its GitHub page shows 422 stars. There is still <strong>no official PC version</strong>, and the build needs leaked Xbox files.</div>
+    <div class="prose">
+      
+<h2>What VIctory-xmem is</h2>
+<p>VIctory-xmem is a fork of VIctory, the open-source compatibility layer that runs the leaked Xbox Series build of GTA 6 on a PC. It was built by developer lobomfz and has been public since Saturday, November 28, 2026. Its GitHub page shows 422 stars and was last pushed on November 30. The upstream project, VIctory by Marvisak, has more than 14,000 stars and is the foundation almost every build in the port race is built on.</p>
+<p>The fork does one specific thing differently: it changes how memory moves between the game and the graphics card. A separate Nvidia variant, VIctory-xmem-nvidia by CrumblePaste, is also in progress. Like every project in this race, VIctory-xmem ships no game files. It only works if the user supplies a leaked Xbox dump, which Take-Two calls stolen.</p>
+
+<h2>Why the Xbox memory layout matters</h2>
+<p>The Xbox Series consoles use unified memory. The CPU and the graphics card share one pool, so the game hands the graphics card a location in memory and the card reads it directly. A PC splits memory in two: system RAM on one side and graphics card memory on the other. The Xbox game expects shared memory, so on a PC the compatibility layer copies data from one side to the other, and that copying costs time on every frame.</p>
+<p>VIctory-xmem removes the copy. With a patched graphics driver on Linux, the graphics card reads the game's memory where it sits, instead of waiting for a copy to arrive. The video that reported the result describes it as letting the PC share its memory the way the Xbox does. The idea is simple. The hard part is getting a driver to allow it, which is where Linux comes in.</p>
+
+<h2>The numbers, and their fine print</h2>
+<p>The figures come from a video published on December 1, 2026, with numbers current as of about 03:30 UTC that day. The test used the same PC, the same Radeon graphics card and the same busy street for both builds.</p>
+<table>
+<tr><th>Build</th><th>Frame rate, same street</th></tr>
+<tr><td>Windows build</td><td>16.5 FPS</td></tr>
+<tr><td>Linux VIctory-xmem build</td><td>33 FPS</td></tr>
+</table>
+<p>Read the fine print before repeating the headline. This is one tester, one machine and one scene. Nobody outside the project has reproduced the numbers. Frame rates in this race are always scene-specific: a busy street is not a dense city centre, and other Linux builds show the same pattern. RAZDA4A-XEN Wave 11, the Linux option we covered in our <a href="../gta-6-on-linux-proton/">Linux report</a>, drops to 5 to 10 FPS in dense areas even when it hits 30 FPS or more elsewhere.</p>
+<p>Thirty-three FPS is also still below the smooth 60 FPS console players expect, and it says nothing about stability, crashes or finishing missions. It is a proof that the memory trick works, not a finished game.</p>
+
+<h2>Why it takes Linux</h2>
+<p>The patch lives in the graphics driver, and that is why Linux gets it first. On Linux, the AMD graphics driver stack is open source, so a developer can patch it and ship the change. On Windows, the driver model and the closed drivers do not allow the same change, and Nvidia's drivers are closed on both systems, which is why the Nvidia version is a separate effort. The video cites Microsoft's own Direct3D 12 and Windows driver documentation as background for why the Windows side is harder.</p>
+<p>That does not mean Windows is stuck. Developers on Windows are chasing the same bottleneck from the other direction, by cutting the work the compatibility layer does per frame. But the Linux route has a structural advantage here: when the fix needs a driver change, open drivers can be changed.</p>
+
+<h2>What happened on Windows meanwhile</h2>
+<p>The Windows side of the race did not stand still, but it moved differently. PortWatch, the tracker that monitors the port projects, retired its 91 percent score for Belobug after GitHub removed that project on November 27. The video also notes that a Windows memory shortcut lasted about two hours before it stopped working. The race is now splitting: Windows builds chase compatibility, while Linux builds chase speed through driver tricks.</p>
+<p>Our <a href="../gta-6-pc-port-december-1-update/">December 1 port update</a> has the full board, including ReVIctory, the build Discord users call the most playable yet, and the low-end forks now running the game on a GTX 1060.</p>
+
+<h2>What this does not mean</h2>
+<p>First, it does not mean GTA 6 is playable on Linux. Thirty-three FPS in one street scene, from one tester, is a long way from a game you can finish. No unofficial build has been shown completing the story, and every build still has frame rate drops, glitches and stability problems.</p>
+<p>Second, it does not mean the official PC version will run better on Linux. Rockstar has announced no PC version and no Linux version. When the official PC version arrives it will be a native Windows game, built for PC memory from the start, not a console build running through a compatibility layer. This result is about the unofficial race, not about Rockstar's plans.</p>
+<p>Third, it does not change the download warning. There is no legitimate GTA 6 PC download anywhere, on Linux or on Windows. The builds in this race run on leaked files that Take-Two calls stolen, and they are taken down fast: Take-Two's November 24 takedown removed 3,007 Project Leonida repositories from GitHub. Anything offered as a ready-made GTA 6 PC download, installer or crack is either an unofficial experiment or a scam, and fake downloads are a known malware and account-theft risk. Our <a href="../gta-6-pc-download-scams/">fake download guide</a> explains how the fakes work. The safe move is still the same: wait for Rockstar to announce a PC version on its own channels.</p>
+
+      <!-- Google AdSense: in-article ad unit can go here -->
+      <p class="updated">Last updated <time datetime="2026-12-01">December 1, 2026</time>. We update this page when Rockstar announces anything new.</p>
+      <div class="sources"><h2>Sources</h2><ul><li><a href="https://www.youtube.com/watch?v=l1ODu7Js19k" rel="noopener" target="_blank">YouTube: GTA 6 Is Running 2x Faster on Linux (December 1, 2026)</a></li><li><a href="https://github.com/lobomfz/VIctory-xmem" rel="noopener" target="_blank">GitHub: lobomfz/VIctory-xmem</a></li><li><a href="https://github.com/Marvisak/VIctory" rel="noopener" target="_blank">GitHub: Marvisak/VIctory</a></li><li><a href="https://flix.pracandy.com/articles/how-gta-6-runs-on-pc-victory-compatibility-layer-explained" rel="noopener" target="_blank">Flix Pracandy: How GTA 6 Runs on PC (and Why It&#x27;s Only 10 FPS)</a></li><li><a href="https://senn-tech.com/en/blog/gta-6-unofficial-pc-ports-technology-and-dmca" rel="noopener" target="_blank">Senn-Tech: GTA 6 unofficial PC ports, tech and the law</a></li></ul></div>
+      <div class="share"><span>Share</span><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-linux-xmem-2x-faster%2F&text=GTA%206%20Runs%20Twice%20as%20Fast%20on%20Linux%3A%20The%20VIctory-xmem%20Memory%20Trick%20Explained" target="_blank" rel="noopener nofollow">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-linux-xmem-2x-faster%2F" target="_blank" rel="noopener nofollow">Facebook</a><a href="https://api.whatsapp.com/send?text=GTA%206%20Runs%20Twice%20as%20Fast%20on%20Linux%3A%20The%20VIctory-xmem%20Memory%20Trick%20Explained%20https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-linux-xmem-2x-faster%2F" target="_blank" rel="noopener nofollow">WhatsApp</a><a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-linux-xmem-2x-faster%2F&title=GTA%206%20Runs%20Twice%20as%20Fast%20on%20Linux%3A%20The%20VIctory-xmem%20Memory%20Trick%20Explained" target="_blank" rel="noopener nofollow">Reddit</a></div>
+    </div>
+  </article>
+</div>
+<div class="wrap related"><h2>More GTA 6 PC news</h2><div class="grid" style="padding-bottom:0"><a class="card" href="../../blog/gta-6-on-linux-proton/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-on-linux-proton.jpg" alt="" loading="lazy" onerror="this.remove()"><span>GTA 6 on Linux</span></div>
+  <div class="body"><div class="meta">Linux · December 1, 2026</div><h2>Can You Play GTA 6 on Linux? RAZDA4A-XEN Wave 11 Adds Proton Support</h2><p>An unofficial GTA 6 port now has an experimental Linux route. RAZDA4A-XEN Wave 11 runs the game through Proton and VKD3D-Proton on AMD graphics cards, but frame rates are low, long sessions freeze, and ray tracing is off.</p></div>
+</a><a class="card" href="../../blog/gta-6-pc-port-victory-20-fps/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-pc-port-victory-20-fps.jpg" alt="" loading="lazy" onerror="this.remove()"><span>VIctory hits 20 FPS</span></div>
+  <div class="body"><div class="meta">PC ports · November 28, 2026</div><h2>GTA 6 PC Port Hits 20 FPS: VIctory's Jump From Seconds Per Frame</h2><p>Unofficial GTA 6 PC ports built on the VIctory compatibility layer have jumped from one frame every few seconds to about 20 FPS, with new footage showing the jet ski sequence at 19 to 23 FPS. The city still drops to around 12 FPS, and nothing is stable or safe to download.</p></div>
+</a><a class="card" href="../../blog/gta-6-pc-port-tracker-portwatch/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-pc-port-tracker-portwatch.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Port tracker</span></div>
+  <div class="body"><div class="meta">Guides · November 25, 2026</div><h2>GTA 6 PC Port Tracker: How Portwatch Scores the Race to Play on PC</h2><p>Portwatch is a live scoreboard for every unofficial attempt to run GTA 6 on PC. Here is how its scale works, what each milestone means, which projects it tracks, and how to tell a real milestone from a fake download.</p></div>
+</a></div></div>
+</main>
+<footer><div class="wrap">
+  <div class="foot-top">
+    <div><a href="../../" class="logo">GTA6<b>PC</b></a><p>GTA 6 PC news, release info and guides · unofficial fan site</p></div>
+    <div class="foot-links"><a href="../../blog/">Blog</a><a href="../../blog/topic/">Topics</a><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy-policy/">Privacy</a><a href="../../terms/">Terms</a><a href="../../disclaimer/">Disclaimer</a><a href="../../feed.xml">RSS</a></div>
+  </div>
+  <p class="legal">GTA6 PC is an unofficial fan site. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks are trademarks of Take-Two Interactive Software, Inc. Artwork credited to Rockstar Games is used for news reporting and commentary.</p>
+</div></footer>
+</body>
+</html>
