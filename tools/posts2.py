@@ -7,52 +7,75 @@ original cover graphic: eyebrow, title, sub, and rows of (label, value, hot).
 POSTS2 = [
 dict(
 slug="gta-6-pc-system-requirements",
+updated="2026-12-02",
 short="System requirements",
 title="GTA 6 PC System Requirements: What We Know and What to Expect",
 h1="GTA 6 PC system requirements: what we know",
-desc="Rockstar hasn't published GTA 6 PC requirements yet. Here's what the console hardware tells us, our estimated specs, and how much storage to plan for.",
+desc="Rockstar still has not published GTA 6 PC system requirements, and every specs table online is invented. Here is the December 2 check, what Digital Foundry's console measurements tell PC players, and our clearly labelled estimates.",
 kicker="Hardware",
-lede="Everyone wants to know if their PC can run GTA 6. Rockstar hasn't said yet, but the console versions give us a solid starting point.",
-tldr="There are <strong>no official GTA 6 PC system requirements</strong> yet. The game was built for PS5 and Xbox Series X|S, so expect to need a <strong>modern 8-core CPU, a current-gen graphics card, 16 GB of RAM or more</strong> and <strong>well over 200 GB on an SSD</strong>. Treat any \"official spec list\" you see right now as fake.",
-related=["gta-6-file-size", "gta-6-pc-launch", "gta-6-pc-vs-console"],
+lede="Everyone wants to know if their PC can run GTA 6. As of December 2, 2026, Rockstar has published no PC version, no PC date and no PC system requirements, and every specs table you see online is invented. The console version, now measured in detail, is the only solid evidence there is. Here is what it tells us, and what it does not.",
+tldr="There are <strong>no official GTA 6 PC system requirements</strong>, because Rockstar has announced no PC version. Every minimum and recommended table online is invented. The console version runs at about <strong>1440p and 30 frames a second</strong> on an 8-core Zen 2 processor, and Digital Foundry doubts even a strong PC will hold a perfectly consistent 60. Our estimates, clearly labelled as estimates, are a <strong>modern 8-core CPU, a current graphics card with 12 GB of VRAM or more, 16 to 32 GB of RAM</strong> and <strong>230 GB or more on an SSD</strong>. Do not buy hardware for GTA 6 yet.",
+related=["gta-6-file-size", "gta-6-pc-vs-console", "best-pc-build-for-gta-6"],
 cover=dict(eyebrow="PC hardware · estimate", title="GTA 6 PC system requirements", sub="Not announced yet. Here's what the consoles tell us.",
            rows=[("CPU", "Modern 8-core", False), ("GPU", "Current-gen card", False), ("RAM", "16 GB+", False), ("Storage", "200+ GB SSD", True), ("Official specs", "Not announced", True)]),
 body="""
-<h2>Why there's no official list yet</h2>
-<p>Rockstar publishes PC requirements when it announces a PC version, and it hasn't announced one for GTA 6. A GamesBeat report says a PC release is planned for early 2027, so requirements could appear in the weeks before that.</p>
+<h2>December 2 check: still no official specs</h2>
+<p>Rockstar has published no GTA 6 PC system requirements, because it has announced no PC version at all. That is still true on December 2, 2026, two weeks after the console launch. Rockstar's official pages list Grand Theft Auto VI for PlayStation 5 and Xbox Series X|S only, and Rockstar Support's platform page, last updated November 18, names no PC store or launcher. Take-Two's own results table lists GTA 6 for PS5 and Xbox Series X|S while naming PC for other games in the same table, so the omission is deliberate, not an oversight. Steam has no Grand Theft Auto VI listing, and Rockstar has named no PC store, so a GTA 6 Steam key sold anywhere today cannot be genuine. Our <a href="../gta-6-pc-steam/">Steam report</a> covers a suspicious app page that appeared and was not Rockstar's game.</p>
+<p>The only reported PC window is still the GamesBeat report from October 13, 2026, which said a PC version was targeting the first quarter of 2027, citing four unnamed sources. Rockstar has not confirmed it. It is a rumour, not a date, and it is not a source for a specs table either. Requirements get published when a PC version is announced, usually on the game's store page. Until that happens, there is nothing official to quote.</p>
+
+<h2>Every specs table online is fake</h2>
+<p>Search for GTA 6 PC requirements and you will find plenty of tables with precise minimum and recommended figures. None of them comes from Rockstar, because Rockstar has published no PC version, no PC date and no PC specs. As of December 2, every minimum and recommended table for GTA 6 on PC is invented. A specs table with no developer source behind it is a guess presented as a fact.</p>
+<p>A fake table is easy to spot once you know the test. First, it claims to be official, or it implies it, without linking to Rockstar or a store page. Second, it gives exact numbers for a product that does not exist yet. Third, it usually copies the shape of another game's requirements, or of a console spec sheet, and fills in the blanks. Some of these tables have been circulating since before the console launch, which is itself proof they are invented: nobody outside Rockstar had the game to measure. The honest pages say so plainly, and this is one of them. The only place official requirements will appear is Rockstar's own site and the store pages once the PC version is announced.</p>
+
+<h2>What Digital Foundry measured on consoles</h2>
+<p>The console version is now measured, not just shown in trailers, and the measurements are the best evidence PC players have. Digital Foundry spent more than 100 hours across all four console versions. Both the base PS5 and the PS5 Pro render internally at about 1440p, upscaled to a 4K output, and both hold a 30 frames a second target. The Pro holds it with perfect frame pacing and adds PSSR upscaling plus ray-traced shadows, while the base PS5 can dip into the mid-20s during long, explosion-heavy sequences. The Xbox Series X matches the base PS5, and the Series S renders at about 720p internally and often sits in the mid to high 20s. No version has a 40 or 60 frames a second mode.</p>
+<p>The important finding is what limits the frame rate. It is the processor, not the graphics chip. Rockstar's technology production director, Marc Chambers, told Kotaku on November 18 that the PS5 Pro's processor is not powerful enough to run the game's complex simulation at higher frame rates, even though its graphics chip is far stronger. Digital Foundry's follow-up analysis agrees: crowds that switch to advanced behaviour when a crime is committed, destruction, and fast world streaming all load the CPU, and the dips happen on every console because they all use very similar Zen 2 processors. Digital Foundry doubts even a strong PC will hold a perfectly consistent 60 frames a second in the worst scenes, and estimates that even twice the console's performance would not be enough there. That is an analyst assessment, not a Rockstar specification, but it is the most useful warning PC players have: a faster graphics card will not buy your way around this game's CPU demands.</p>
 
 <h2>What the console hardware tells us</h2>
-<p>GTA 6 is a current-gen-only game. It skipped PS4 and Xbox One completely, so it's built around the PS5 and Xbox Series X|S. Those consoles use:</p>
+<p>GTA 6 is a current-gen-only game. It skipped PS4 and Xbox One completely, so it is built around the PS5 and Xbox Series X|S. Those consoles use:</p>
 <ul>
 <li>An 8-core AMD Zen 2 processor</li>
 <li>An AMD RDNA 2 graphics chip, roughly 10 teraflops on PS5 and 12 on Series X</li>
 <li>16 GB of shared memory</li>
 <li>A fast NVMe SSD, which the game relies on to stream its world</li>
 </ul>
-<p>PC versions usually need a bit more than the console to match it, because Windows and PC drivers add overhead, and because PC players want higher frame rates and resolutions.</p>
+<p>PC versions usually need a bit more than the console to match it, because Windows and PC drivers add overhead, and because PC players want higher frame rates and resolutions. This time the CPU matters more than usual. The game uses up a 2019-era 8-core processor entirely to deliver 30 frames a second on console, and sometimes not even that. If you are planning a PC for GTA 6, the processor deserves at least as much of your budget as the graphics card, which is the opposite of the usual advice for most games.</p>
 
 <h2>Our estimated specs</h2>
-<p>These are our estimates based on the console hardware and Rockstar's past PC releases. They are not official.</p>
+<p>These are our estimates based on the console hardware, Digital Foundry's measurements and Rockstar's past PC releases. They are not official, and they will be wrong in detail. They are a planning guide, not a promise.</p>
 <div class="table-wrap"><table>
 <tr><th></th><th>Minimum (estimate)</th><th>Recommended (estimate)</th></tr>
-<tr><td>CPU</td><td>6-core, Ryzen 5 / Core i5 from recent years</td><td>8-core, Ryzen 7 / Core i7 from recent years</td></tr>
+<tr><td>CPU</td><td>6-core, Ryzen 5 / Core i5 from recent years</td><td>8-core, Ryzen 7 / Core i7 from recent years, ideally a recent X3D chip for 60 fps hopes</td></tr>
 <tr><td>GPU</td><td>Graphics card with 8 GB VRAM, roughly RTX 3060 / RX 6600 class</td><td>12 GB+ VRAM, roughly RTX 4070 / RX 7800 XT class</td></tr>
 <tr><td>RAM</td><td>16 GB</td><td>32 GB</td></tr>
 <tr><td>Storage</td><td>SSD, 230+ GB free</td><td>NVMe SSD, 250+ GB free</td></tr>
 <tr><td>OS</td><td>Windows 10/11 64-bit</td><td>Windows 11 64-bit</td></tr>
 </table></div>
+<p>The minimum column is a guess at what might run the game at console-like settings. The recommended column is a guess at what might run it well at 1440p. Nothing here is confirmed, and the 60 fps question is the least certain part of all: Digital Foundry's analysis suggests even strong hardware may struggle to hold 60 in the worst CPU-bound scenes.</p>
 
 <h2>Storage is the safest prediction</h2>
-<p>On consoles, GTA 6 is reported to be around a 210 GB download. PC versions are often a little larger once high-resolution textures are included, so plan for well over 200 GB. A hard drive will very likely be too slow, since the game was designed for console SSDs. More in our <a href="../gta-6-file-size/">GTA 6 file size guide</a>.</p>
+<p>On consoles, GTA 6 is reported to be around a 210 GB download, and Rockstar's pre-load notice said players need up to 212 GB of free space. PC versions are often a little larger once high-resolution textures are included, so plan for well over 200 GB, and 230 to 250 GB to be safe. A hard drive will very likely be too slow, since the game was designed for console SSDs. More in our <a href="../gta-6-file-size/">GTA 6 file size guide</a>.</p>
+<p>Memory is the other safe prediction. The consoles have 16 GB of shared memory, and the unofficial PC port race already shows how hungry this game is: one project, Whiplash, reports needing 29 GB of system RAM and 14.5 GB of video memory to run the leaked console build through a compatibility layer. That is an unofficial experiment, not the official game, but it points the same way as the console hardware. 16 GB of RAM is our minimum estimate, and 32 GB is the safer target. Our <a href="../gta-6-pc-port-memory-wall/">memory wall explainer</a> covers why the ports eat so much RAM.</p>
 
 <h2>Should you upgrade now?</h2>
-<p>Not yet. Prices change, and the real requirements could be higher or lower than anyone expects. If you're building a PC anyway, an 8-core CPU, 32 GB of RAM, a 1 TB or 2 TB NVMe SSD and a current graphics card is a safe target for GTA 6 and other big games.</p>
+<p>Not yet. Prices change, and the real requirements could be higher or lower than anyone expects. Buying a graphics card today for a game with no announced PC version, no date and no specs is guessing with your money. The one thing the evidence does say is where to put the money when you do upgrade: a strong modern CPU matters more for this game than for most, because the console version is CPU-limited at 30 frames a second. If you are building a PC anyway, an 8-core CPU, 32 GB of RAM, a 1 TB or 2 TB NVMe SSD and a current graphics card is a safe target for GTA 6 and other big games.</p>
+<p>Do not buy hardware from a seller who quotes GTA 6 specs as a reason to buy. No seller has official specs either. And do not buy a GTA 6 PC key, download or pre-order from any site: there is no PC version to buy, and our <a href="../gta-6-pc-download-scams/">fake download guide</a> explains how those scams work.</p>
 
-<h2>Beware fake "official" spec lists</h2>
-<p>Spec sheets claiming to be official GTA 6 PC requirements have been circulating for months. Rockstar hasn't released any. The only place official requirements will appear is Rockstar's own site and the store pages once the PC version is announced.</p>
+<h2>How to check your PC once Rockstar posts requirements</h2>
+<p>When Rockstar announces the PC version, the requirements will appear on Rockstar's own site and on the Steam or Epic Games Store page. Compare your CPU, graphics card, RAM and free SSD space against the official minimum and recommended lists, and ignore every table that appeared before that announcement. We will update this page the day Rockstar publishes real specs.</p>
 """,
+faq=[("What are the GTA 6 PC system requirements?", "None exist. Rockstar has announced no PC version, so it has published no minimum or recommended CPU, graphics card, RAM or storage figures. Every requirements table online is invented. The only solid evidence is the console hardware and Digital Foundry's measurements of the console version."),
+("Will my RTX 3060 run GTA 6 on PC?", "Nobody can say yet, because there is no PC version to test. The console graphics chip is roughly RX 6700 class, so an RTX 3060 is a reasonable guess for a minimum-level card, but that is our estimate, not a fact. The bigger question is the CPU: the console version is CPU-limited at 30 frames a second, so a strong processor matters more than usual."),
+("How much RAM will GTA 6 need on PC?", "Unknown, because no official specs exist. The consoles have 16 GB of shared memory, so 16 GB is our minimum estimate and 32 GB is the safer target. The unofficial port race already shows the game's appetite: one project reports needing 29 GB of system RAM, though that is an unofficial experiment, not the official game."),
+("How big will GTA 6 be on PC?", "Unknown, because Rockstar has published no PC size. The console version is reported at about a 210 GB download, with pre-load needing up to 212 GB of free space. Plan for 230 to 250 GB free on an SSD. A hard drive will very likely be too slow."),
+("Will GTA 6 run at 60fps on PC?", "Unknown, and the evidence is cautious. No console version has a 60fps mode, and Rockstar has ruled one out on current consoles because the CPU is the limit. Digital Foundry doubts even a strong PC will hold a perfectly consistent 60 frames a second in the worst scenes, and assesses that a high-end CPU such as a recent Ryzen X3D would be needed to have a chance. That is an analyst assessment, not a specification.")],
 sources=[
 ("GamesBeat: Grand Theft Auto VI's PC release is slated for Q1 2027", "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/"),
+("TechGuideHQ: GTA 6 PC, official status, Steam and system requirements", "https://techguidehq.com/gta-6-pc/"),
+("InfoZone: GTA 6 PC release date and requirements, the honest answer", "https://infozoneofficial.com/gta-6-pc-release-date/"),
+("BottleneckCalculator: GTA 6 PC system requirements, why every specs table online is fake", "https://bottleneckcalcullator.com/blog/gta-6-pc-system-requirements/"),
+("Engadget: Rockstar just settled a major question about GTA 6's controversial FPS decision", "https://www.engadget.com/2321134/rockstar-just-settled-a-major-question-about-gta-6s-controversial-fps-decision/"),
+("TweakTown: GTA 6 hitting a consistent 60 FPS even with PC hardware is doubtful", "https://www.tweaktown.com/news/114810/gta-6-hitting-a-consistent-60-fps-even-with-pc-hardware-is-doubtful/index.html"),
 ("GamesRadar: GTA 6 GB size", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gb-size/"),
 ("TweakTown: GTA 6 download size revealed, and it's over 200 GB", "https://www.tweaktown.com/news/114341/grand-theft-auto-6-download-size-revealed-and-yes-its-over-200-gb/index.html"),
 ],
