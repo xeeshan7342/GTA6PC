@@ -82,13 +82,18 @@ sources=[
 ),
 dict(
 slug="gta-6-pc-price",
+updated="2026-12-03",
 short="PC price",
 title="GTA 6 PC Price: How Much Will It Cost? (Editions Explained)",
 h1="How much will GTA 6 cost on PC?",
-desc="GTA 6 costs $79.99 on PS5 and Xbox, with a $99.99 Ultimate Edition. Here's what that means for the PC price, and why you shouldn't buy PC keys yet.",
+desc="GTA 6 costs $79.99 on PS5 and Xbox, with a $99.99 Ultimate Edition, and Take-Two's chief calls $80 an incredible bargain. Here is what that means for the PC price, the UK and euro prices, and why you shouldn't buy PC keys yet.",
 kicker="Price",
 lede="GTA 6 launched at a higher price than most games. PC pricing hasn't been announced, but Rockstar's history makes a good guess possible.",
-tldr="On consoles, GTA 6 costs <strong>$79.99 (Standard)</strong> and <strong>$99.99 (Ultimate, digital only)</strong>. PC pricing <strong>hasn't been announced</strong>, but Rockstar has usually priced PC versions the same as consoles. <strong>Don't buy GTA 6 PC keys</strong> anywhere right now, because they don't exist.",
+tldr="On consoles, GTA 6 costs <strong>$79.99 (Standard)</strong> and <strong>$99.99 (Ultimate, digital only)</strong>. In the UK that is <strong>£69.99 and £89.99</strong>, and in the eurozone <strong>€79.99 and €99.99</strong>. Take-Two chief Strauss Zelnick calls $80 an <strong>incredible bargain</strong>. PC pricing <strong>hasn't been announced</strong>, but Rockstar has usually priced PC versions the same as consoles. <strong>Don't buy GTA 6 PC keys</strong> anywhere right now, because they don't exist.",
+faq=[("Why does GTA 6 cost $80?", "Take-Two chief executive Strauss Zelnick defended the $80 price on the company's August 7, 2026 earnings call, saying game prices have not kept pace with inflation and that GTA 6 will be an incredible bargain because Rockstar is known for overdelivering. He also said the company could have charged more given the hype, and that NBA 2K27 stays at $70, so the $80 price is specific to GTA 6, not a new standard for every Take-Two game."),
+("How much does GTA 6 cost in the UK and Europe?", "On the PlayStation Store and Xbox Store, GTA 6 costs £69.99 for Standard and £89.99 for Ultimate in the UK, and €79.99 and €99.99 across the eurozone, including Germany, France, Spain, Italy, the Netherlands and Ireland. UK and EU prices include VAT; in the US, sales tax is added on top of the $79.99 list price in most states."),
+("How much will GTA 6 cost on PC?", "Rockstar has not announced a PC price. Its recent history points to the same price as consoles: GTA V launched on PC in 2015 at $59.99, the same as consoles, and Red Dead Redemption 2 did the same in 2019. If that pattern holds, expect around $79.99 for Standard and $99.99 for Ultimate on PC, with regional prices varying. That is an expectation, not an announcement."),
+("Can I buy GTA 6 for PC yet?", "No. There is no PC version, no PC store page and no PC pre-order. Any site selling GTA 6 PC keys or PC pre-order codes is a scam.")],
 related=["gta-6-pc-release-date", "gta-6-pc-launch", "gta-6-pc-download-scams"],
 cover=dict(eyebrow="Price · editions", title="GTA 6 price on PC", sub="Console prices are set. PC is not announced.",
            rows=[("Standard (console)", "$79.99", False), ("Ultimate (console)", "$99.99", False), ("Physical copy", "Code in a box", False), ("PC price", "Not announced", True)]),
@@ -102,6 +107,23 @@ body="""
 <tr><td>Ultimate upgrade</td><td>$20.00</td><td>For Standard owners</td></tr>
 </table></div>
 <p>Pre-orders came with a Vintage Vice City pack, and digital pre-orders also included a month of GTA+.</p>
+
+<h2>What Take-Two's chief says about the $80 price</h2>
+<p>GTA 6 is the first Rockstar game to launch at $80, and Take-Two's chief executive Strauss Zelnick spent part of the company's August 7, 2026 earnings call defending that number. Asked why GTA 6 costs $80 while NBA 2K27 stays at $70, he said the goal is to deliver far more value than the price charged, and that the real cost of a big game is much lower today than it was 20 years ago because pricing has not kept pace with inflation.</p>
+<p>His exact words were blunt: "To say that we expect that Grand Theft Auto 6 will be an incredible bargain as experiences go is a gross understatement, because Rockstar Games is known for overdelivering." He added that given the hype around the game, the company could have made any number of other pricing choices, and that offering phenomenal value at $80 makes sense for some players while the Ultimate Edition at $100 offers incremental value for others. He also called pre-orders exceptional, then added the caveat that the company had not sold a single unit yet, because pre-orders can be cancelled.</p>
+<p>None of that changes the PC price, because there is no PC version to price yet. But it does tell PC players two things. First, Take-Two sees $80 as a fair price for this game, not a launch discount, so there is no reason to expect the PC version to arrive cheaper. Second, the $80 figure is specific to GTA 6: NBA 2K27 staying at $70 shows Take-Two is not moving every game to $80.</p>
+
+<h2>GTA 6 price by region</h2>
+<p>The US dollar prices are the only ones Take-Two published itself. The other prices below come from the official PlayStation Store and Xbox Store listings, checked in late October 2026. The same two editions are sold everywhere, and the price is identical on PS5 and Xbox in each region.</p>
+<div class="table-wrap"><table>
+<tr><th>Region</th><th>Standard</th><th>Ultimate</th></tr>
+<tr><td>United States</td><td>$79.99</td><td>$99.99</td></tr>
+<tr><td>United Kingdom</td><td>£69.99</td><td>£89.99</td></tr>
+<tr><td>Eurozone (Germany, France, Spain, Italy, Netherlands, Ireland)</td><td>€79.99</td><td>€99.99</td></tr>
+<tr><td>Canada</td><td>C$109.99</td><td>C$139.99</td></tr>
+<tr><td>Australia</td><td>A$129.95</td><td>A$159.95</td></tr>
+</table></div>
+<p>UK and EU prices include VAT, so £69.99 is what you pay at checkout. In the US, sales tax is added on top of the $79.99 list price in most states. The Ultimate upgrade costs the same as the gap between the editions in each region, $20, £20 or €20, so buying Standard now and upgrading later costs nothing extra.</p>
 
 <h2>What will GTA 6 cost on PC?</h2>
 <p>Rockstar hasn't announced PC pricing. Its recent history points to the same price as consoles:</p>
@@ -125,6 +147,9 @@ sources=[
 ("Windows Central: GTA VI price confirmed at $79.99 with a $99.99 Ultimate Edition", "https://www.windowscentral.com/gaming/grand-theft-auto-vi-price-confirmed-at-usd79-99-with-a-feature-locking-ultimate-edition-at-usd99-99-and-the-physical-edition-is-just-a-code-in-a-box"),
 ("TechRadar: We finally know the official GTA 6 price", "https://www.techradar.com/gaming/we-finally-know-the-official-gta-6-price-its-expensive-but-not-too-bad"),
 ("Engadget: Rockstar reveals pricing for Grand Theft Auto 6", "https://engadget.com/2200483/rockstar-reveals-gta-6-pricing-launch/"),
+("Kotaku: Take-Two Boss Explains Why GTA 6 Is $80 And NBA 2K27 Is $70", "https://kotaku.com/gta-6-grand-theft-auto-price-80-70-nba-2k27-take-two-2k-strauss-zelnick-2000722431"),
+("GamesBeat: Take-Two CEO Strauss Zelnick isn't doing a victory lap before GTA VI sales start", "https://gamesbeat.com/take-two-ceo-strauss-zelnick-isnt-doing-a-victory-lap-before-gta-vi-sales-start-exclusive-interview/"),
+("Gaming Route: GTA 6 Price by Region: US, UK, India, Euro, Canada and More", "https://gamingroute.com/gta-6-price-by-region/"),
 ],
 ),
 dict(
