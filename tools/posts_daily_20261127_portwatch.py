@@ -6,30 +6,37 @@ PW = "https://portwatch-vi.xyz"
 POSTS_DAILY_20261127_PORTWATCH = [
 dict(
 slug="gta-6-pc-ports-taken-down",
+updated="2026-12-07",
 short="Takedown tracker",
-title="Every GTA 6 PC Port Taken Down So Far: Leonida, ZETTROX and More",
+title="Every GTA 6 PC Port Taken Down So Far: VIctory, XCL, Leonida and More",
 h1="Every GTA 6 PC port taken down so far",
-desc="Leonida, ZETTROX, americas-recomp and omonkey have all gone offline since November 23. Here is which GTA 6 PC projects are gone, when, and whether Take-Two was behind it.",
+desc="Take-Two has filed 22 DMCA notices and roughly 13,900 GitHub repositories are gone, including VIctory, XCL and Leonida. Here is every GTA 6 PC project taken down, when, and why.",
 kicker="Tracker",
-lede="In the week since GTA 6 launched on consoles, the community projects trying to run the leaked Xbox build on PC have started disappearing. Some were hit by a Take-Two DMCA notice. Others vanished with no notice at all. This page keeps one running list of every project that has gone offline, and what is known about why.",
+lede="Since GTA 6 launched on consoles, nearly every community project trying to run the leaked Xbox build on PC has been taken down. Most were hit by Take-Two DMCA notices. Others vanished with no notice at all. This page keeps one running list of every project that has gone offline, and what is known about why.",
 img_alt="Tracker graphic listing GTA 6 PC port projects taken down since November 23, 2026",
-tldr="As of November 27, 2026, <strong>four GTA 6 PC projects</strong> tracked by PortWatch have gone offline: <strong>Leonida</strong> (deleted November 23, then 3,007 forks disabled by a Take-Two DMCA notice on November 24), <strong>americas-recomp</strong> (404 since November 23), <strong>ZETTROX</strong> (404 on November 25, account gone) and the private <strong>omonkey</strong> build (taken down November 25). Only Leonida has a published DMCA notice. Projects such as VIctory and XCL are still online.",
-faq=[("Which GTA 6 PC ports have been taken down?", "As of November 27, 2026: Leonida, americas-recomp, ZETTROX and the private omonkey build. Leonida's fork network of 3,007 repositories was disabled by a Take-Two DMCA notice. The other three went offline without a published DMCA notice."),
-     ("Did Take-Two file a DMCA notice against GTA 6 PC ports?", "Yes, one so far. Take-Two's notice dated November 24, 2026 targeted the Leonida repository, and GitHub applied it to the project's entire network of 3,007 forks. Take-Two argued Leonida is a derivative work of GTA 6 and that its 'bring your own files' approach could only mean the leaked Xbox build."),
-     ("Is VIctory or XCL still online?", "Yes, as of November 27, 2026. They are not GitHub forks of Leonida, so the November 24 notice did not cover them. PortWatch warns the same legal argument could be used against them."),
+tldr="As of December 7, 2026, Take-Two has filed <strong>22 DMCA notices</strong> on GitHub since November 24, removing roughly <strong>13,800 to 13,900 repositories</strong>. The biggest projects are gone: <strong>Leonida</strong> (November 24), <strong>VIctory and VIctory-NVIDIA</strong> (December 1) and <strong>XCL</strong> (December 3). Others, including <strong>Belobug</strong>, <strong>CGBJ</strong>, <strong>ZETTROX</strong> and <strong>Foxhound</strong>, disappeared without a published notice. There is still no official PC version and no legitimate download.",
+faq=[("Which GTA 6 PC ports have been taken down?", "As of December 7, 2026: Leonida, VIctory, VIctory-NVIDIA, XCL and Copperframe were removed by Take-Two DMCA notices, and Belobug, CGBJ, ZETTROX, americas-recomp, Foxhound and the private omonkey build went offline without a published notice. In total about 13,800 to 13,900 GitHub repositories have been removed."),
+     ("Did Take-Two file DMCA notices against GTA 6 PC ports?", "Yes, 22 so far. The first, dated November 24, 2026, took down Leonida and 3,007 forks. A wave on December 1 removed VIctory and about 7,800 repositories, and a third on December 3 removed XCL and about 3,000 more."),
+     ("Are VIctory or XCL still online?", "No. VIctory and VIctory-NVIDIA were removed on December 1, 2026, and XCL on December 3, both after Take-Two DMCA notices. Some developers say they will file counter-notices."),
      ("Why did ZETTROX disappear?", "Nobody knows yet. The repository and the Zettrox GitHub account both returned 404 errors by 17:26 UTC on November 25, 2026, and no DMCA notice has been published. It could have been deleted by its owner or removed for another reason."),
      ("Can I still download a GTA 6 PC port?", "There is no legitimate GTA 6 PC download. Re-uploads of removed projects are circulating, but they still need the leaked game files and many 'ready to play' packages are malware. We do not link to any of them.")],
 body=f"""
 <h2>The takedown list</h2>
-<p>This table covers projects on the PortWatch board that are now offline. We update it as new ones go down.</p>
+<p>This table covers every GTA 6 PC project we know has gone offline. We update it as new ones go down. Click a project for our full report.</p>
 <div class="table-wrap"><table>
-<tr><th>Project</th><th>Approach</th><th>Went offline</th><th>What happened</th><th>DMCA notice?</th></tr>
-<tr><td>Leonida</td><td>Static recompilation</td><td>November 23</td><td>GitHub repo deleted, 179,000-member Discord gone, creator quit. Fork network disabled the next day</td><td><strong>Yes</strong>, Take-Two, November 24</td></tr>
-<tr><td>americas-recomp</td><td>Relinker and shader recompiler</td><td>About 22:00 UTC, November 23</td><td>Repository returns 404. Owner's account still active, so likely deleted or made private</td><td>None published</td></tr>
-<tr><td>ZETTROX</td><td>Compatibility layer</td><td>By 17:26 UTC, November 25</td><td>Repository and the whole Zettrox account return 404</td><td>None published</td></tr>
-<tr><td>omonkey</td><td>Private build (never public)</td><td>November 25</td><td>Owner reported it taken down. It had only ever been shown on Rumble streams</td><td>None published</td></tr>
+<tr><th>Project</th><th>Went offline</th><th>What happened</th><th>DMCA notice?</th></tr>
+<tr><td>Leonida</td><td>November 23 to 24</td><td>Repo deleted and creator quit, then 3,007 forks disabled</td><td><strong>Yes</strong>, Take-Two</td></tr>
+<tr><td>americas-recomp</td><td>November 23</td><td>Repository returns 404, owner's account still active</td><td>None published</td></tr>
+<tr><td>ZETTROX</td><td>November 25</td><td>Repository and the whole account return 404</td><td>None published</td></tr>
+<tr><td>omonkey</td><td>November 25</td><td>Private build, owner reported it taken down</td><td>None published</td></tr>
+<tr><td><a href="../gta-6-pc-port-cgbj-vanished/">CGBJ</a></td><td>November 26</td><td>Went public, then returned 404 within the hour</td><td>None published</td></tr>
+<tr><td><a href="../gta-6-pc-port-belobug-removed/">Belobug</a></td><td>November 27</td><td>Repository and author account removed by GitHub for a Terms of Service violation</td><td>No (GitHub ToS)</td></tr>
+<tr><td><a href="../gta-6-victory-nvidia-dmca-takedown/">VIctory and VIctory-NVIDIA</a></td><td>December 1</td><td>About 3,400-repo network disabled, part of a wave of roughly 7,800</td><td><strong>Yes</strong>, Take-Two</td></tr>
+<tr><td><a href="../gta-6-pc-takedown-xcl-xbox-compatibility-layer/">XCL</a></td><td>December 3</td><td>General Xbox compatibility layer, about 1,200 repos disabled in a third wave</td><td><strong>Yes</strong>, Take-Two</td></tr>
+<tr><td><a href="../gta-6-pc-port-copperframe-amd-takedown/">Copperframe</a></td><td>December 3</td><td>AMD-tuned continuation of VIctory, 16-repo network disabled</td><td><strong>Yes</strong>, Take-Two</td></tr>
+<tr><td><a href="../gta-6-pc-port-leonida-legacy-shutdown-arrest/">Leonida Legacy</a></td><td>December 3</td><td>Project announced it was shutting down; reasons unconfirmed</td><td>None published</td></tr>
+<tr><td><a href="../gta-6-pc-port-foxhound-goes-dark/">Foxhound</a></td><td>December 5</td><td>Repository returns 404</td><td>None found yet</td></tr>
 </table></div>
-<p>One more entry is unclear. PortWatch's data shows CGBJ's repository returning a 404, while CGBJ's own November 26 update says it is public. Until that is resolved we are not counting it as removed.</p>
 
 <h2>Leonida: the only confirmed Take-Two takedown</h2>
 <p>Leonida was the biggest GTA 6 PC project by far, with more than 32,000 GitHub stars. On the night of November 23 its Discord server stopped resolving, its repository was deleted and its creator said he was stepping away, all within about an hour. At the time, nobody had published a legal notice.</p>
@@ -45,8 +52,9 @@ body=f"""
 <p>None of this came out of nowhere. On November 18, the day before GTA 6 launched, Take-Two sent GitHub four DMCA notices against unofficial GTA V ports, including iOS, macOS and Android versions. Reports counted from 349 disabled forks of one project to more than 600 projects in total. Three of the four projects shipped no game files, and Take-Two argued that telling users to bring their own copy did not excuse them.</p>
 <p>That is the same argument it used against Leonida, and every GTA 6 project on the PortWatch board uses a similar "use your own copy" line. Developers can file a counter-notice, which forces GitHub to restore the code unless Take-Two sues. Take-Two did exactly that over the re3 and reVC GTA III and Vice City projects in 2021.</p>
 
-<h2>Who is still online</h2>
-<p>VIctory, XCL and the builds forked from them are still up as of November 27, along with separately uploaded copies of Leonida. They are not GitHub forks of Leonida, so the November 24 notice did not reach them. PortWatch's own assessment is that the same argument could be applied to any of them. Our explainer <a href="../take-two-shut-down-gta-6-pc-ports/">Will Take-Two shut down every GTA 6 PC port?</a> covers what could happen next.</p>
+<h2>The scale of the crackdown</h2>
+<p>What started as one notice against Leonida became a campaign. On December 1, a wave of notices removed VIctory, the base most other ports were built on, and XDA Developers put that wave at 11 notices and roughly 7,800 repositories. On December 3 a third wave added 10 more notices, including XCL, and Copperframe was hit the same day. By then the running total was 22 notices and roughly 13,800 to 13,900 repositories.</p>
+<p>GitHub did push back on one point. It found Take-Two's anti-circumvention claim insufficient, but removed the repositories anyway on the other copyright grounds. Some developers say their code contains nothing from Rockstar and plan to fight. We explain how that works in <a href="../gta-6-pc-port-dmca-counter-notice/">can the taken-down GTA 6 PC ports come back?</a>, and what Take-Two might do next in <a href="../take-two-shut-down-gta-6-pc-ports/">will Take-Two shut down every GTA 6 PC port?</a></p>
 
 <h2>What this means for you</h2>
 <p>The takedowns don't change the basics. None of these projects is a finished, legitimate way to play GTA 6 on PC, all of them depend on leaked game files, and re-uploads of removed projects are exactly the kind of thing scammers repackage with malware. If you want the official version, the <a href="../gta-6-pc-release-date/">PC release date page</a> has the latest, and our <a href="../gta-6-pc-download-scams/">scam guide</a> explains how to spot fake downloads.</p>

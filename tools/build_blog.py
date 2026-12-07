@@ -510,6 +510,17 @@ for _p in POSTS:
     _p.setdefault("related", RELATED.get(_p["slug"], []))
 # Newest first, so the homepage and blog index lead with the latest news.
 POSTS = POSTS_DAILY_20261207_B2 + POSTS_DAILY_20261207_B1 + POSTS_DAILY_20261206_B5 + POSTS_DAILY_20261206_B4 + POSTS_DAILY_20261206_B3 + POSTS_DAILY_20261206_VIRAL + POSTS_DAILY_20261206_B2 + POSTS_DAILY_20261206_B1 + POSTS_DAILY_20261205_B5 + POSTS_DAILY_20261205_B4 + POSTS_DAILY_20261205_B3 + POSTS_DAILY_20261205_B2 + POSTS_DAILY_20261205_B1 + POSTS_DAILY_20261204_B5 + POSTS_DAILY_20261204_B4 + POSTS_DAILY_20261204_B2 + POSTS_DAILY_20261204_B1 + POSTS_DAILY_20261203_B5 + POSTS_DAILY_20261203_B4 + POSTS_DAILY_20261203_B3 + POSTS_DAILY_20261203_B2 + POSTS_DAILY_20261203_B1 + POSTS_DAILY_20261202_TORRENT + POSTS_DAILY_20261202_B4 + POSTS_DAILY_20261202_B3 + POSTS_DAILY_20261202_B2 + POSTS_DAILY_20261202_B1 + POSTS_DAILY_20261201_B5 + POSTS_DAILY_20261201_B4 + POSTS_DAILY_20261201_B3 + POSTS_DAILY_20261201_B2 + POSTS_DAILY_20261201_B1 + POSTS_DAILY_20261130_B5 + POSTS_DAILY_20261130_B4 + POSTS_DAILY_20261130_B3 + POSTS_DAILY_20261130_B2 + POSTS_DAILY_20261130_B1 + POSTS_DAILY_20261129_B5 + POSTS_DAILY_20261129_B4 + POSTS_DAILY_20261129_B3 + POSTS_DAILY_20261129_B2 + POSTS_DAILY_20261129_B1 + POSTS_DAILY_20261128_B5 + POSTS_DAILY_20261128_B4 + POSTS_DAILY_20261128_B3 + POSTS_DAILY_20261128_B2 + POSTS_DAILY_20261128_B1 + POSTS_DAILY_20261127_B5 + POSTS_DAILY_20261127_B4 + POSTS_DAILY_20261127_B3 + POSTS_DAILY_20261127_PORTWATCH + POSTS_DAILY_20261127_B2 + POSTS_DAILY_20261127_B1 + POSTS_DAILY_20261126_B5 + POSTS_DAILY_20261126_B4 + POSTS_DAILY_20261126_B3 + POSTS_DAILY_20261126_B2 + POSTS_DAILY_20261126_B1 + POSTS_DAILY_20261125_B5 + POSTS_DAILY_20261125_B3 + POSTS_DAILY_20261125_B2 + POSTS_DAILY_20261125_B1 + POSTS_DAILY_20261124_B5 + POSTS_DAILY_20261124_B4 + POSTS_DAILY_20261124_B3 + POSTS_DAILY_20261124_B2_MUSE + POSTS_DAILY_20261124_B1 + POSTS_DAILY_20261124_B2 + NEW2 + NEW + POSTS + POSTS2 + POSTS4 + POSTS_DAILY_20261123_B2 + POSTS_DAILY_20261123_B3 + POSTS_DAILY_20261123_B4 + POSTS_DAILY_20261123_B5
+# Site cleanup (tools/site_cleanup.json): unpublished posts become redirect stubs,
+# short-lived posts stay readable but are kept out of Google and the sitemap.
+import re as _re
+_CLEAN = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "site_cleanup.json")))
+UNPUBLISHED = _CLEAN.get("unpublished", {})
+_NOINDEX = set(_CLEAN.get("noindex", []))
+_NOINDEX_RX = [_re.compile(x) for x in _CLEAN.get("noindex_patterns", [])]
+def is_noindex(q):
+    return q["slug"] in _NOINDEX or any(r.search(q["slug"]) for r in _NOINDEX_RX)
+POSTS = [q for q in POSTS if q["slug"] not in UNPUBLISHED]
+INDEXED = [q for q in POSTS if not is_noindex(q)]
 BY_SLUG = {q["slug"]: q for q in POSTS}
 
 # Stable per-post dates. A post keeps its first publish date forever; "modified" only
@@ -601,7 +612,7 @@ for p in POSTS:
         lds.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]})
     sources = "".join(f'<li><a href="{u}" rel="noopener" target="_blank">{html.escape(t)}</a></li>' for t, u in p["sources"])
     related = "".join(card(q, 2) for q in related_for(p))
-    page = head(p["title"], p["desc"], path, 2, f"{SITE}/assets/blog/{p['slug']}.jpg", "article", lds) + nav(2, "blog") + f'''
+    page = head(p["title"], p["desc"], path, 2, f"{SITE}/assets/blog/{p['slug']}.jpg", "article", lds, noindex=is_noindex(p)) + nav(2, "blog") + f'''
 <main>
 <div class="narrow">
   <div class="crumbs"><a href="../../">Home</a> / <a href="../">Blog</a> / <a href="../topic/{topic_of(p)}/">{TOPIC_NAME[topic_of(p)]}</a></div>
@@ -726,7 +737,7 @@ write("blog/topic/index.html", head(f"GTA 6 PC Topics | {NAME}", "Browse GTA 6 P
 from email.utils import format_datetime
 import datetime
 _pub = format_datetime(datetime.datetime(2026, 11, 23, 12, 0, tzinfo=datetime.timezone.utc))
-rss_items = "".join(f"""  <item><title>{html.escape(q['title'])}</title><link>{SITE}/blog/{q['slug']}/</link><guid>{SITE}/blog/{q['slug']}/</guid><pubDate>{format_datetime(datetime.datetime.fromisoformat(q["published"] + "T12:00:00+00:00"))}</pubDate><description>{html.escape(q['desc'])}</description><enclosure url="{SITE}/assets/blog/{q['slug']}.jpg" type="image/jpeg" length="0"/></item>\n""" for q in POSTS)
+rss_items = "".join(f"""  <item><title>{html.escape(q['title'])}</title><link>{SITE}/blog/{q['slug']}/</link><guid>{SITE}/blog/{q['slug']}/</guid><pubDate>{format_datetime(datetime.datetime.fromisoformat(q["published"] + "T12:00:00+00:00"))}</pubDate><description>{html.escape(q['desc'])}</description><enclosure url="{SITE}/assets/blog/{q['slug']}.jpg" type="image/jpeg" length="0"/></item>\n""" for q in INDEXED)
 write("feed.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
@@ -808,8 +819,16 @@ def _img(u):
     return f"<image:image><image:loc>{SITE}/{u}</image:loc></image:image>"
 sm_rows = [f"  <url><loc>{SITE}/</loc><lastmod>{LATEST_MOD}</lastmod>{_img('assets/og-default.jpg')}</url>\n"]
 sm_rows += [f"  <url><loc>{SITE}/{u}</loc>" + (f"<lastmod>{LATEST_MOD}</lastmod>" if u.startswith("blog/") else "") + "</url>\n" for u in urls[1:]]
-sm_rows += [f"  <url><loc>{SITE}/blog/{q['slug']}/</loc><lastmod>{q['modified']}</lastmod>{_img('assets/blog/' + q['slug'] + '.jpg')}</url>\n" for q in POSTS]
+sm_rows += [f"  <url><loc>{SITE}/blog/{q['slug']}/</loc><lastmod>{q['modified']}</lastmod>{_img('assets/blog/' + q['slug'] + '.jpg')}</url>\n" for q in INDEXED]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + "".join(sm_rows) + "</urlset>\n"
 write("sitemap.xml", sm)
 write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /marketing/\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n")
-print("ok", len(POSTS), "posts")
+for _old, _new in UNPUBLISHED.items():
+    _to = f"{SITE}/blog/{_new}/"
+    write(f"blog/{_old}/index.html", f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Moved | {NAME}</title>
+<meta name="robots" content="noindex, follow"><link rel="canonical" href="{_to}">
+<meta http-equiv="refresh" content="0; url={_to}"></head>
+<body><p>This page has moved to <a href="{_to}">{_to}</a>.</p></body></html>
+''')
+print("ok", len(POSTS), "posts |", len(INDEXED), "indexed |", len(UNPUBLISHED), "redirected")

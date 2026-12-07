@@ -1,0 +1,21 @@
+{
+ "_note": "Read by build_blog.py. 'unpublished': slug -> target slug; the old URL becomes a redirect stub and the post leaves lists, sitemap and feed. 'noindex': posts kept live for readers but hidden from Google and the sitemap. 'noindex_patterns': regexes on slugs, so new daily port updates are hidden automatically.",
+ "unpublished": {
+  "gta-6-recomplauncher-one-click-installer": "is-downloading-leaked-gta-6-illegal",
+  "gta-6-pc-fitgirl-repack-147gb": "gta-6-pc-download-scams",
+  "gta-6-pc-repack-209-gb-rutor-real-or-fake": "gta-6-pc-download-scams",
+  "gta-6-recomp-torrent-insaneramzes-warning": "gta-6-pc-download-scams",
+  "gta-6-pc-port-project-whiplash": "gta-6-pc-port-projects-compared",
+  "gta-6-pc-port-hardware-amd-vs-nvidia": "gta-6-pc-port-hardware-what-you-need",
+  "gta-6-pc-download": "gta-6-pc-download-scams",
+  "anyps5-gta-6-tracker": "anyps5-gta-6-pc-progress-stalled-december",
+  "anyps5-explained": "anyps5-gta-6-pc",
+  "how-to-play-gta-6-on-pc": "play-gta-6-on-pc-remote-play"
+ },
+ "noindex": [
+  "gta-6-december-2026-week-ahead-pc"
+ ],
+ "noindex_patterns": [
+  "^gta-6-pc-port-(november|december|january|february|march)-[0-9]+-update$"
+ ]
+}
