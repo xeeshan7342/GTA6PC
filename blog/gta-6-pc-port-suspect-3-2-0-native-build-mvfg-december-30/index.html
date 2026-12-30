@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 PC Port Suspect 3.2.0: MVFG Frame Generation, XeSS and FSR Fallbacks Explained</title>
+<meta name="description" content="Suspect 3.2.0 landed late on December 29, 2026 with experimental MVFG 2x to 6x frame generation, XeSS and FSR fallbacks, ultrawide fixes and a PS5 Pro preset. Classic stays on 3.1.0, and Rockstar has announced no PC version.">
+<link rel="canonical" href="https://gta6pc.buzz/blog/gta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="GTA6 PC">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA 6 PC Port Suspect 3.2.0: MVFG Frame Generation, XeSS and FSR Fallbacks Explained">
+<meta property="og:description" content="Suspect 3.2.0 landed late on December 29, 2026 with experimental MVFG 2x to 6x frame generation, XeSS and FSR fallbacks, ultrawide fixes and a PS5 Pro preset. Classic stays on 3.1.0, and Rockstar has announced no PC version.">
+<meta property="og:url" content="https://gta6pc.buzz/blog/gta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30/">
+<meta property="og:image" content="https://gta6pc.buzz/assets/blog/gta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0f0b1e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="alternate" type="application/rss+xml" title="GTA6 PC news" href="https://gta6pc.buzz/feed.xml">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7088404924117690" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "GTA 6 PC Port Suspect 3.2.0: MVFG Frame Generation, XeSS and FSR Fallbacks Explained", "description": "Suspect 3.2.0 landed late on December 29, 2026 with experimental MVFG 2x to 6x frame generation, XeSS and FSR fallbacks, ultrawide fixes and a PS5 Pro preset. Classic stays on 3.1.0, and Rockstar has announced no PC version.", "image": ["https://gta6pc.buzz/assets/blog/gta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30.jpg"], "datePublished": "2026-12-30", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "GTA6 PC Editorial", "url": "https://gta6pc.buzz/about/"}, "publisher": {"@type": "Organization", "name": "GTA6 PC", "url": "https://gta6pc.buzz"}, "mainEntityOfPage": "https://gta6pc.buzz/blog/gta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gta6pc.buzz/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://gta6pc.buzz/blog/"}, {"@type": "ListItem", "position": 3, "name": "Leaks & PC ports", "item": "https://gta6pc.buzz/blog/topic/leaks-and-ports/"}, {"@type": "ListItem", "position": 4, "name": "What is new in Suspect 3.2.0 for GTA 6 on PC?", "item": "https://gta6pc.buzz/blog/gta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When was Suspect 3.2.0 released?", "acceptedAnswer": {"@type": "Answer", "text": "Late on December 29, 2026, at 23:00 UTC, after 3.1.0 and 3.1.1 earlier in the same release run. Two trackers record the same date, time and version."}}, {"@type": "Question", "name": "What is MVFG in Suspect 3.2.0?", "acceptedAnswer": {"@type": "Answer", "text": "MVFG is an experimental built in frame generation system with 2x to 6x multipliers in the Native engine. It inserts generated frames between rendered ones, so it can smooth motion without raising the real frame rate or improving input response."}}, {"@type": "Question", "name": "Did Suspect Classic change in 3.2.0?", "acceptedAnswer": {"@type": "Answer", "text": "No. Classic stays on 3.1.0. The 3.2.0 changes belong to the Native engine and the launcher, including XeSS frame generation, an FSR 2x fallback and the overhauled Mods page."}}, {"@type": "Question", "name": "Does Suspect 3.2.0 run faster?", "acceptedAnswer": {"@type": "Answer", "text": "No gain is promised. Trackers note heavy drops for 8 GB cards at 4K with FSR frame generation and an open Intel Arc crash issue. Community rankings on December 30 put Suspect second with reported figures around 29 frames per second and 9.7 GB VRAM, but those are mixed hardware reports, not official requirements."}}, {"@type": "Question", "name": "Is Suspect an official GTA 6 PC version?", "acceptedAnswer": {"@type": "Answer", "text": "No. Suspect is an unofficial community project with no game files and no connection to Rockstar or Take-Two. Rockstar has announced no PC version, date, store page or system requirements."}}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="../../" class="logo">GTA6<b>PC</b></a>
+  <div class="nav-links"><a href="../../">Home</a><a href="../" aria-current="page">Blog</a><a href="../../about/">About</a><a href="../../contact/">Contact</a></div>
+</div></nav>
+<main>
+<div class="narrow">
+  <div class="crumbs"><a href="../../">Home</a> / <a href="../">Blog</a> / <a href="../topic/leaks-and-ports/">Leaks & PC ports</a></div>
+  <article>
+    <header>
+      <div class="eyebrow">Leaks and ports</div>
+      <h1 class="display">What is new in Suspect 3.2.0 for GTA 6 on PC?</h1>
+      <div class="byline"><span>By <a href="../../about/">GTA6 PC Editorial</a></span><span>Published <time datetime="2026-12-30">December 30, 2026</time></span></div>
+      <p class="lede">The unofficial Suspect project shipped three releases in one day and finished with version 3.2.0 late on December 29. The headline is frame generation, but the small print matters more than the multiplier.</p>
+    </header>
+    <figure class="hero-img"><img src="../../assets/blog/gta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30.jpg" alt="Poster about Suspect 3.2.0 adding MVFG frame generation to the unofficial GTA 6 PC port" width="1600" height="900" onerror="this.closest('figure').remove()"><figcaption>Graphic: GTA6 PC</figcaption></figure>
+    <div class="tldr"><strong class="t">Short answer</strong>Suspect <strong>3.2.0</strong> was released on <strong>December 29, 2026 at 23:00 UTC</strong> for the unofficial GTA 6 PC port. The Native engine gains <strong>experimental MVFG frame generation from 2x to 6x</strong>, plus <strong>Intel XeSS frame generation and an automatic FSR 2x fallback</strong>, ultrawide resolutions, ray traced shadow fixes and an overhauled Mods page. <strong>Classic stays on 3.1.0</strong> and did not change. Trackers put Suspect second in community Lab rankings on December 30, behind PengVIn. Suspect is unofficial, contains no game files, and Rockstar has announced <strong>no GTA 6 PC version, date or system requirements</strong>.</div>
+    <div class="prose">
+      
+<h2>Three releases in one day</h2>
+<p>Suspect had a busy December 29. The project, which split into two engines with version 3.0, shipped 3.1.0 and 3.1.1 first and then closed the day with 3.2.0 at 23:00 UTC. Two independent trackers record the same sequence and the same final version. PortWatch VI, in its December 30 report, describes three December 29 releases culminating in 3.2.0. PortWatch 6, which audits the active community builds against their primary release records, lists Suspect stable v3.2.0 with the same December 29, 23:00 UTC timestamp and notes that Classic stays on 3.1.0.</p>
+<p>That split is the first thing to understand. Suspect Classic is the older engine, limited to NVIDIA cards. Suspect Native is the newer one that also runs on AMD and Intel hardware. Everything new in 3.2.0 belongs to Native and to the launcher around it. If you use Classic, this release changes nothing for you, and the version number on your engine staying at 3.1.0 is expected, not a failed update. Our earlier <a href="../gta-6-pc-port-suspect-3-0-1-dual-engine-native-build-december-27/">Suspect 3.0.1 dual engine report</a> explains how the two engines differ.</p>
+<h2>MVFG: what 2x to 6x frame generation really means</h2>
+<p>The headline feature is MVFG, a built in experimental frame generation system with multipliers from 2x to 6x. Frame generation does not render more real frames. It inserts generated frames between rendered ones, so motion can look smoother on a high refresh screen while the underlying game still updates at its real frame rate. A 6x multiplier on a build rendering 15 real frames per second does not play like 90 real frames per second. Input response, physics and animation still follow the real rate, and generated frames can smear around fast moving edges, fences and text.</p>
+<p>That is why the word experimental matters, and why the surrounding fallbacks matter as much as MVFG itself. Version 3.2.0 adds Intel XeSS frame generation and an automatic FSR 2x fallback, so Native can pick a frame generation path that matches the graphics card instead of forcing one method on everyone. Trackers also record the limits in plain language: no frame rate gain is promised, 8 GB cards at 4K with FSR frame generation can drop heavily, and an Intel Arc crash issue remains open. Treat any screenshot showing a huge frame rate with MVFG at 6x as a display number, not a performance result.</p>
+<div class="table-wrap"><table>
+<tr><th>Part of Suspect</th><th>Version after December 29</th><th>What changed</th></tr>
+<tr><td>Native engine</td><td><strong>3.2.0</strong></td><td>MVFG 2x to 6x, XeSS frame generation, FSR 2x fallback</td></tr>
+<tr><td>Classic engine</td><td><strong>3.1.0, unchanged</strong></td><td>Nothing in this release</td></tr>
+<tr><td>Launcher</td><td><strong>3.2.0</strong></td><td>Overhauled Mods page, archive support, benchmarking</td></tr>
+<tr><td>Display</td><td>Native 3.2.0</td><td>Ultrawide resolutions including 3840x1080 and 5120x2160</td></tr>
+<tr><td>Official GTA 6 PC</td><td>Not announced</td><td>No Rockstar version, date or requirements</td></tr>
+</table></div>
+<h2>The quieter changes are the useful ones</h2>
+<p>Frame generation gets the headline, but the fixes underneath decide whether a session holds together. Trackers list ray traced shadow fixes carried through the 3.1 line, a fog fix for Radeon RX 9000 cards, a glass workaround for RTX 50 cards, and a RAM to VRAM cache that can use up to a quarter of system memory. The launcher gains an overhauled Mods page with archive handling and a benchmarking tool, and the one click PS5 Pro preset from 3.1 remains the fastest way to set upscaling, ray tracing, shadows and reflections together.</p>
+<p>Ultrawide support is the other practical step. The 3.1.1 release already filled 21:9 and 32:9 screens properly, menus and map included, and 3.2.0 is recorded with specific ultrawide resolutions such as 3840x1200, 3840x1080 and 5120x2160. For players on wide monitors, correct aspect ratio and interface scaling change every minute of play. A 6x frame generation multiplier changes only how smooth motion looks, and only if the real frame rate underneath is already stable.</p>
+<h2>Second in the rankings, with the usual caveats</h2>
+<p>On December 30, PortWatch VI placed Suspect second in its community Lab rankings with a 97.3 score across 121 testers, behind PengVIn at 98.3, with reported figures of 29.0 frames per second and 9.7 GB of VRAM. Tester volume more than doubled, and the sample included its first AMD reports. Those numbers describe a rolling window of community reports on mixed hardware. They are useful for comparing community projects with each other, and useless as official requirements, because Rockstar has published none.</p>
+<p>Keep the same caution for every performance claim around this project. When Suspect 3.1 was announced, the team claimed a 21.6 percent frame rate gain in one test on an RTX 3070, while its own release notes promised no performance gain. Both statements can be true: one test on one PC is not a promise for every PC. The honest reading of 3.2.0 is similar. It is a feature release, not a speed release, and its most important sentence is the one saying no gain is promised.</p>
+<h2>Safety and the official position</h2>
+<p>Suspect is unofficial third party code built around leaked console material. It contains no game files, and this site carries no download or setup links for it or any other port. Unofficial builds carry real risks: takedowns, fake copies with malware, and no support if something breaks. Our <a href="../gta-6-pc-download-scams/">download scam guide</a> covers the fake installer traps, and the <a href="../gta-6-pc-port-tequila-0-8-2-mod-manager-v2-december-29/">Tequila 0.8.2 report</a> shows how quickly the community scene can shift, with that project removed from one ranking on the same day Suspect climbed.</p>
+<p>Rockstar launched GTA 6 on November 19, 2026 for PlayStation 5 and Xbox Series X and S, and has announced no PC version since. The reported early 2027 window remains an unconfirmed report, covered in our <a href="../gta-6-pc-release-date/">PC release date tracker</a>. Suspect 3.2.0 is a notable community milestone, especially for frame generation options on AMD and Intel cards. It does not make GTA 6 official on PC, and it does not tell you what PC Rockstar will eventually ask for.</p>
+<h2>Frequently asked questions</h2>
+<h3>When was Suspect 3.2.0 released?</h3>
+<p>Late on December 29, 2026, at 23:00 UTC, after 3.1.0 and 3.1.1 earlier in the same release run. Two trackers record the same date, time and version.</p>
+<h3>What is MVFG in Suspect 3.2.0?</h3>
+<p>MVFG is an experimental built in frame generation system with 2x to 6x multipliers in the Native engine. It inserts generated frames between rendered ones, so it can smooth motion without raising the real frame rate or improving input response.</p>
+<h3>Did Suspect Classic change in 3.2.0?</h3>
+<p>No. Classic stays on 3.1.0. The 3.2.0 changes belong to the Native engine and the launcher, including XeSS frame generation, an FSR 2x fallback and the overhauled Mods page.</p>
+<h3>Does Suspect 3.2.0 run faster?</h3>
+<p>No gain is promised. Trackers note heavy drops for 8 GB cards at 4K with FSR frame generation and an open Intel Arc crash issue. Community rankings on December 30 put Suspect second with reported figures around 29 frames per second and 9.7 GB VRAM, but those are mixed hardware reports, not official requirements.</p>
+<h3>Is Suspect an official GTA 6 PC version?</h3>
+<p>No. Suspect is an unofficial community project with no game files and no connection to Rockstar or Take-Two. Rockstar has announced no PC version, date, store page or system requirements.</p>
+
+      <!-- Google AdSense: in-article ad unit can go here -->
+      <p class="updated">Last updated <time datetime="2026-12-30">December 30, 2026</time>. We update this page when Rockstar announces anything new.</p>
+      <div class="sources"><h2>Sources</h2><ul><li><a href="https://portwatchvi.online/news/2026-12-30-suspect-v32-vodka-continued-114-homestead-alert" rel="noopener" target="_blank">PortWatch VI: Suspect v3.2, VODKA 1.1.4 and Homestead alert, December 30, 2026</a></li><li><a href="https://portwatch-6.com/active-builds/" rel="noopener" target="_blank">PortWatch 6: Active GTA 6 PC builds, reviewed December 29, 2026</a></li><li><a href="https://pcwatchvi.com/en/news/2026-12-29-suspect-3-1" rel="noopener" target="_blank">PCWatch VI: Suspect 3.1 frame rate claim checked, December 29, 2026</a></li><li><a href="https://underported.com/stories/gta-6-suspect-port-3-1/" rel="noopener" target="_blank">Underported: GTA 6 Suspect port 3.1, December 29, 2026</a></li></ul></div>
+      <div class="share"><span>Share</span><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30%2F&text=GTA%206%20PC%20Port%20Suspect%203.2.0%3A%20MVFG%20Frame%20Generation%2C%20XeSS%20and%20FSR%20Fallbacks%20Explained" target="_blank" rel="noopener nofollow">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30%2F" target="_blank" rel="noopener nofollow">Facebook</a><a href="https://api.whatsapp.com/send?text=GTA%206%20PC%20Port%20Suspect%203.2.0%3A%20MVFG%20Frame%20Generation%2C%20XeSS%20and%20FSR%20Fallbacks%20Explained%20https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30%2F" target="_blank" rel="noopener nofollow">WhatsApp</a><a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-pc-port-suspect-3-2-0-native-build-mvfg-december-30%2F&title=GTA%206%20PC%20Port%20Suspect%203.2.0%3A%20MVFG%20Frame%20Generation%2C%20XeSS%20and%20FSR%20Fallbacks%20Explained" target="_blank" rel="noopener nofollow">Reddit</a></div>
+    </div>
+  </article>
+</div>
+<div class="wrap related"><h2>More GTA 6 PC news</h2><div class="grid" style="padding-bottom:0"><a class="card" href="../blog/gta-6-pc-port-suspect-3-0-1-dual-engine-native-build-december-27/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-pc-port-suspect-3-0-1-dual-engine-native-build-december-27.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Suspect 3.0.1</span></div>
+  <div class="body"><div class="meta">Leaks & PC ports · December 28, 2026</div><h2>Suspect 3.0.1 Puts Classic and Native Engines in One Launcher and Climbs to Third</h2><p>Suspect v3.0.0 and v3.0.1, released December 27, 2026, unite Classic and Native engines in one Windows launcher with save migration and automatic backups. Community Lab data on December 28 puts Suspect third at 95.8 to 95.9, with 9.9 GB VRAM and zero recorded crashes. It is unofficial, and Rockstar has announced no PC version.</p></div>
+</a><a class="card" href="../blog/gta-6-pc-port-tequila-0-8-2-mod-manager-v2-december-29/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-pc-port-tequila-0-8-2-mod-manager-v2-december-29.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Tequila 0.8.2</span></div>
+  <div class="body"><div class="meta">Leaks & PC ports · December 29, 2026</div><h2>GTA 6 Tequila 0.8.2: Mod Manager V2, XeSS Frame Generation and a Debug Tab</h2><p>Tequila 0.8.2 arrived on December 29, 2026 with a rebuilt Mod Manager V2, opt-in Intel XeSS and XeMFG frame generation, a searchable Debug tab, faster startup and fixes for RTX 50 and some Radeon picture glitches. It is still an unofficial project, and tracker coverage of it changed the same day.</p></div>
+</a><a class="card" href="../blog/gta-6-pc-download-scams/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-pc-download-scams.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Scam warning</span></div>
+  <div class="body"><div class="meta">Safety · November 23, 2026</div><h2>Fake GTA 6 PC Downloads: How to Spot the Scams and Stay Safe</h2><p>There is no GTA 6 PC download. Fake installers, demos and ISOs are spreading infostealers and ransomware. Here's how to spot them and what to do if you clicked one.</p></div>
+</a></div></div>
+</main>
+<footer><div class="wrap">
+  <div class="foot-top">
+    <div><a href="../../" class="logo">GTA6<b>PC</b></a><p>GTA 6 PC news, release info and guides · unofficial fan site</p></div>
+    <div class="foot-links"><a href="../../blog/">Blog</a><a href="../../blog/topic/">Topics</a><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy-policy/">Privacy</a><a href="../../terms/">Terms</a><a href="../../disclaimer/">Disclaimer</a><a href="../../feed.xml">RSS</a></div>
+  </div>
+  <p class="legal">GTA6 PC is an unofficial fan site. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks are trademarks of Take-Two Interactive Software, Inc. Artwork credited to Rockstar Games is used for news reporting and commentary.</p>
+</div></footer>
+</body>
+</html>
