@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vodka Continued 1.1.5 Fixes GTA 6 PC VRAM Leaks and the Post-Shader Crash</title>
+<meta name="description" content="Vodka Continued 1.1.5, released December 30, 2026, fixes the Native crash after shader preparation and video memory leaks during play in the unofficial GTA 6 PC port. The NVIDIA GPU stop after 20 to 50 minutes is not confirmed fixed, and Rockstar has announced no PC version.">
+<link rel="canonical" href="https://gta6pc.buzz/blog/gta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="GTA6 PC">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Vodka Continued 1.1.5 Fixes GTA 6 PC VRAM Leaks and the Post-Shader Crash">
+<meta property="og:description" content="Vodka Continued 1.1.5, released December 30, 2026, fixes the Native crash after shader preparation and video memory leaks during play in the unofficial GTA 6 PC port. The NVIDIA GPU stop after 20 to 50 minutes is not confirmed fixed, and Rockstar has announced no PC version.">
+<meta property="og:url" content="https://gta6pc.buzz/blog/gta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31/">
+<meta property="og:image" content="https://gta6pc.buzz/assets/blog/gta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0f0b1e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="alternate" type="application/rss+xml" title="GTA6 PC news" href="https://gta6pc.buzz/feed.xml">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7088404924117690" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Vodka Continued 1.1.5 Fixes GTA 6 PC VRAM Leaks and the Post-Shader Crash", "description": "Vodka Continued 1.1.5, released December 30, 2026, fixes the Native crash after shader preparation and video memory leaks during play in the unofficial GTA 6 PC port. The NVIDIA GPU stop after 20 to 50 minutes is not confirmed fixed, and Rockstar has announced no PC version.", "image": ["https://gta6pc.buzz/assets/blog/gta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31.jpg"], "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "GTA6 PC Editorial", "url": "https://gta6pc.buzz/about/"}, "publisher": {"@type": "Organization", "name": "GTA6 PC", "url": "https://gta6pc.buzz"}, "mainEntityOfPage": "https://gta6pc.buzz/blog/gta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gta6pc.buzz/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://gta6pc.buzz/blog/"}, {"@type": "ListItem", "position": 3, "name": "Leaks & PC ports", "item": "https://gta6pc.buzz/blog/topic/leaks-and-ports/"}, {"@type": "ListItem", "position": 4, "name": "What does Vodka Continued 1.1.5 fix, and what is still broken?", "item": "https://gta6pc.buzz/blog/gta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When was Vodka Continued 1.1.5 released?", "acceptedAnswer": {"@type": "Answer", "text": "On December 30, 2026 at 16:30 UTC, as the recommended stable build. A separate 1.1.6-beta.1 test build followed about two hours later for people who opt into the beta channel."}}, {"@type": "Question", "name": "What does Vodka Continued 1.1.5 fix?", "acceptedAnswer": {"@type": "Answer", "text": "The Native crash right after shader preparation, video memory growth during play from raw reflections, Ray Reconstruction and Frame Warp, a Legacy background shader memory problem, and a rare error that freed GPU memory still in use. It also adds logging for graphics card stops."}}, {"@type": "Question", "name": "Does 1.1.5 fix the NVIDIA GPU stop after 20 to 50 minutes?", "acceptedAnswer": {"@type": "Answer", "text": "Not confirmed. The author says the memory fixes may affect it but there is no proof yet, and trackers still advise the Legacy renderer if it happens, especially on 8 GB cards."}}, {"@type": "Question", "name": "Is Vodka Continued an official GTA 6 PC version?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is an unofficial community project with no connection to Rockstar. Rockstar has announced no PC version, date or system requirements, and any site selling a GTA 6 PC download is fake."}}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="../../" class="logo">GTA6<b>PC</b></a>
+  <div class="nav-links"><a href="../../">Home</a><a href="../" aria-current="page">Blog</a><a href="../../about/">About</a><a href="../../contact/">Contact</a></div>
+</div></nav>
+<main>
+<div class="narrow">
+  <div class="crumbs"><a href="../../">Home</a> / <a href="../">Blog</a> / <a href="../topic/leaks-and-ports/">Leaks & PC ports</a></div>
+  <article>
+    <header>
+      <div class="eyebrow">Leaks and ports</div>
+      <h1 class="display">What does Vodka Continued 1.1.5 fix, and what is still broken?</h1>
+      <div class="byline"><span>By <a href="../../about/">GTA6 PC Editorial</a></span><span>Published <time datetime="2026-12-31">December 31, 2026</time></span></div>
+      <p class="lede">One day after making its Native renderer the default, the unofficial Vodka Continued project shipped a stability patch aimed squarely at crashes and creeping video memory use.</p>
+    </header>
+    <figure class="hero-img"><img src="../../assets/blog/gta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31.jpg" alt="Poster about Vodka Continued 1.1.5 fixing VRAM leaks in the unofficial GTA 6 PC port" width="1600" height="900" onerror="this.closest('figure').remove()"><figcaption>Poster about Vodka Continued 1.1.5 fixing VRAM leaks in the unofficial GTA 6 PC port. Original GTA6 PC poster, not game artwork.</figcaption></figure>
+    <div class="tldr"><strong class="t">Short answer</strong>Vodka Continued, an unofficial GTA 6 PC port with no connection to Rockstar, released <strong>stable version 1.1.5 on December 30, 2026 at 16:30 UTC</strong>. All of the changes came from one contributor, Sinkleberg, and they target stability: the <strong>Native crash right after shader preparation</strong>, <strong>video memory growth during play</strong> from raw reflections, Ray Reconstruction and Frame Warp, and a Legacy background shader memory problem. The author reports six hours of testing without a crash and peak Native video memory <strong>334 MiB lower</strong> than 1.1.4, at the same frame rate. The known NVIDIA graphics card stop after 20 to 50 minutes in Native is <strong>not confirmed fixed</strong>. Rockstar has announced <strong>no PC version, date or system requirements</strong>.</div>
+    <div class="prose">
+<h2>A patch about memory, not frame rate</h2>
+<p>Vodka Continued is one of the community projects that picked up the unofficial GTA 6 PC work after the original VODKA project shut down on December 24, 2026. Version 1.1.4, covered in our <a href="../gta-6-pc-port-vodka-continued-1-1-4-stable-native-default-december-30/">previous report</a>, made the Native renderer the default on fresh installs. Version 1.1.5 followed on December 30 at 16:30 UTC, and two independent trackers, PortWatch 6 and Snapmatic, record the same release time and the same headline fixes. It is a small, focused patch: nothing in it promises more frames per second, and the author's own test says speed is unchanged.</p>
+<p>That framing matters because memory behaviour, not raw speed, is what has made these unofficial builds hard to live with. A game that starts well and then grows its video memory use until the driver gives up will crash an hour into a session, which is worse for most players than a slightly lower but stable frame rate. Version 1.1.5 is aimed at exactly that failure mode.</p>
+
+<h2>What 1.1.5 fixes</h2>
+<p>Every change in the release is credited to Sinkleberg. The list, as reported by BuckMe from the release notes and cross-checked against the PortWatch 6 audit, is:</p>
+<div class="table-wrap"><table>
+<tr><th>Problem</th><th>What changed in 1.1.5</th><th>Reference</th></tr>
+<tr><td>Native crashed right after shader preparation</td><td>The build ran out of space at low memory addresses at that step; the crash is fixed</td><td>Issue 900, PR 920</td></tr>
+<tr><td>Video memory grew during play in Native</td><td>Raw reflections were creating new buffers every frame, and Ray Reconstruction and Frame Warp held buffers that were no longer needed</td><td>PR 932, 912, 933, 934</td></tr>
+<tr><td>Legacy background shader compilation ate memory</td><td>The memory is now freed earlier, before Windows starts struggling</td><td>PR 935</td></tr>
+<tr><td>A rare error freed memory still in use by the GPU</td><td>Fixed in Native</td><td>PR 913</td></tr>
+<tr><td>No useful log when the graphics card stopped</td><td>Native now logs the stop reason and free video memory, to speed up diagnosis</td><td>PR 914, 918</td></tr>
+</table></div>
+<p>The first launch after updating takes longer, because Native prepares its shaders again and the driver rebuilds its own cache on top. Several minutes of preparation and early stutter are expected behaviour for this release, not a sign that something broke. Saves and settings carry over, according to the release reporting.</p>
+
+<h2>How it was tested, and what was not tested</h2>
+<p>The author's testing is described in unusual detail, and it is worth reading with its limits attached. Sinkleberg ran the patch against 1.1.4 for six hours in total without a single crash, and peak video memory in Native came out 334 MiB lower. On the test PC, an RTX 4070 SUPER on driver 621.47 at 4K with DLSS Quality, Native delivered 38.7 frames per second with a 1 percent low of 31 in a one minute city driving run, exactly the same speed as 1.1.4. A repeat run with Ray Reconstruction completed without errors.</p>
+<p>Just as clearly, the notes say what was not tested: AMD and Intel graphics cards, real 8 GB graphics cards, Windows 10 and Linux. So the honest summary is that 1.1.5 is verified on one well specified NVIDIA system and reported, not proven, everywhere else. Early player reports are mixed in the usual way. One RTX 4060 Laptop owner reported more micro-stutter in Legacy than on 1.1.4 while admitting the comparison routes were not controlled, and a tracker cited an RTX 5070 Ti crash after about two and a half hours. Single reports like these neither confirm nor cancel a six hour author test; they are a reminder that mixed hardware produces mixed results.</p>
+
+<h2>The problem 1.1.5 does not claim to solve</h2>
+<p>The main open issue is unchanged and the release notes say so outright. On some NVIDIA cards, the graphics card stops in Native after 20 to 50 minutes of play. The memory fixes in 1.1.5 may affect it, since a leak and a device stop can be related, but the author states there is no proof yet. The new stop-reason logging exists precisely to gather the evidence that would settle the question.</p>
+<p>Other known issues carry over as well. Water, glass and shadows under cars can still look wrong in Native, raw reflections can switch themselves off shortly after launch, and for DLSS Frame Generation on NVIDIA, driver 617.42 is still the recommended one because the newer 621.47 build is reported to crash inside the driver itself. Owners of 8 GB cards are still advised by trackers to prefer the Legacy renderer, since Native uses roughly half a gigabyte more video memory. None of this is official guidance, because there is no official PC version to have guidance about. It is community knowledge about unofficial code, and it should be read that way.</p>
+
+<h2>The 1.1.6 beta, and the fake site warning</h2>
+<p>About two hours after the stable release, a test build, 1.1.6-beta.1, appeared for people who opt into a beta channel. It is about different work: CPU offloading in Native, water fixes, frame generation and ray tracing, plus 24 accelerated shaders for Radeon RX 9000 cards, with a reported 7 to 8 percent gain on an RX 9060 XT and much smaller gains on a fast PC. PortWatch 6 and BuckMe both describe it as a tester build, with 1.1.5 the recommended stable version. We are reporting its existence, not recommending it.</p>
+<p>The safety warning around this project also remains live. Trackers continue to flag a lookalike website using the project's name that is not run by the developers and is reported to distribute a password stealer. This site never links to unofficial downloads, and the general rule still holds: any site selling or bundling a GTA 6 PC download, key or ready made installer is not selling an official product, because Rockstar has released no PC version. Our <a href="../gta-6-pc-release-date/">release date status page</a> tracks what is actually confirmed, and the <a href="../gta-6-pc-port-lab-rankings-december-30-pengvin-suspect-darner/">December 30 community rankings</a> show where Vodka Continued sat among the other unofficial projects before this patch.</p>
+
+<h2>What this means</h2>
+<p>Version 1.1.5 is best read as maintenance on a moving target. The unofficial scene is now iterating on stability, memory budgets and renderer defaults, which is the kind of unglamorous work that separates a demo from something people can run for an evening. It does not change the official picture at all. GTA 6 remains a PlayStation 5 and Xbox Series X and S game since November 19, 2026, with no announced PC version, date, store page or system requirements, and every build discussed here is unofficial code built around leaked console material.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>When was Vodka Continued 1.1.5 released?</h3>
+<p>On December 30, 2026 at 16:30 UTC, as the recommended stable build. A separate 1.1.6-beta.1 test build followed about two hours later for people who opt into the beta channel.</p>
+<h3>What does Vodka Continued 1.1.5 fix?</h3>
+<p>The Native crash right after shader preparation, video memory growth during play from raw reflections, Ray Reconstruction and Frame Warp, a Legacy background shader memory problem, and a rare error that freed GPU memory still in use. It also adds logging for graphics card stops.</p>
+<h3>Does 1.1.5 fix the NVIDIA GPU stop after 20 to 50 minutes?</h3>
+<p>Not confirmed. The author says the memory fixes may affect it but there is no proof yet, and trackers still advise the Legacy renderer if it happens, especially on 8 GB cards.</p>
+<h3>Is Vodka Continued an official GTA 6 PC version?</h3>
+<p>No. It is an unofficial community project with no connection to Rockstar. Rockstar has announced no PC version, date or system requirements, and any site selling a GTA 6 PC download is fake.</p>
+
+
+      <!-- Google AdSense: in-article ad unit can go here -->
+      <p class="updated">Last updated <time datetime="2026-12-31">December 31, 2026</time>. We update this page when Rockstar announces anything new.</p>
+      <div class="sources"><h2>Sources</h2><ul><li><a href="https://buckme.pro/en/articles/vodka-continued-1-1-5-fork-gta-6-na-pk-pochinil-utechki-videopamyati" rel="noopener" target="_blank">BuckMe: Vodka Continued 1.1.5 fixes video memory leaks, December 31, 2026</a></li><li><a href="https://portwatch-6.com/projects/vodka-continued/" rel="noopener" target="_blank">PortWatch 6: Vodka Continued 1.1.5, VRAM and crash fixes, reviewed December 30, 2026</a></li><li><a href="https://snapmatic.org/vodka-continued" rel="noopener" target="_blank">Snapmatic: Vodka Continued v1.1.5 changelog and crash fixes, updated December 30, 2026</a></li></ul></div>
+      <div class="share"><span>Share</span><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31%2F&text=Vodka%20Continued%201.1.5%20Fixes%20GTA%206%20PC%20VRAM%20Leaks%20and%20the%20Post-Shader%20Crash" target="_blank" rel="noopener nofollow">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31%2F" target="_blank" rel="noopener nofollow">Facebook</a><a href="https://api.whatsapp.com/send?text=Vodka%20Continued%201.1.5%20Fixes%20GTA%206%20PC%20VRAM%20Leaks%20and%20the%20Post-Shader%20Crash%20https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31%2F" target="_blank" rel="noopener nofollow">WhatsApp</a><a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-pc-port-vodka-continued-1-1-5-vram-leak-fix-december-31%2F&title=Vodka%20Continued%201.1.5%20Fixes%20GTA%206%20PC%20VRAM%20Leaks%20and%20the%20Post-Shader%20Crash" target="_blank" rel="noopener nofollow">Reddit</a></div>
+    </div>
+  </article>
+</div>
+<div class="wrap related"><h2>More GTA 6 PC news</h2><div class="grid" style="padding-bottom:0"><a class="card" href="../../blog/gta-6-pc-port-vodka-continued-1-1-4-stable-native-default-december-30/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-pc-port-vodka-continued-1-1-4-stable-native-default-december-30.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Vodka 1.1.4 stable</span></div>
+  <div class="body"><div class="meta">Leaks and ports · December 30, 2026</div><h2>Vodka Continued 1.1.4 Is Now Stable: Native Renderer Default, Legacy for 8 GB Cards</h2><p>Vodka Continued 1.1.4 moved to stable on December 29, 2026, making its Native renderer the default on fresh RTX and RX 9000 installs. Legacy remains the safer choice for 8 GB cards and some NVIDIA systems.</p></div>
+</a><a class="card" href="../../blog/gta-6-pc-port-lab-rankings-december-30-pengvin-suspect-darner/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-pc-port-lab-rankings-december-30-pengvin-suspect-darner.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Port rankings Dec 30</span></div>
+  <div class="body"><div class="meta">Leaks and ports · December 30, 2026</div><h2>GTA 6 PC Port Rankings on December 30: PengVIn First, Suspect Second, Darner Third</h2><p>The December 30, 2026 community Lab rankings put PengVIn first at 98.3, Suspect second at 97.3 after its 3.2.0 release, and Darner third at 96.9, with Vodka Continued and LMB tied behind them. Here is the full top five, what the scores measure, and what they cannot tell you.</p></div>
+</a><a class="card" href="../../blog/gta-6-pc-release-date/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-pc-release-date.jpg" alt="" loading="lazy" onerror="this.remove()"><span>When on PC?</span></div>
+  <div class="body"><div class="meta">Release date · November 23, 2026</div><h2>When Is GTA 6 Coming to PC? Release Date Status (December 2026)</h2><p>GTA 6 is out on PS5 and Xbox Series X|S, but Rockstar hasn't set a PC date. Here's the reported Q1 2027 window, what Rockstar's history suggests, and what to watch for.</p></div>
+</a>
+</div>
+</main>
+<footer><div class="wrap">
+  <div class="foot-top">
+    <div><a href="../../" class="logo">GTA6<b>PC</b></a><p>GTA 6 PC news, release info and guides · unofficial fan site</p></div>
+    <div class="foot-links"><a href="../../blog/">Blog</a><a href="../../blog/topic/">Topics</a><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy-policy/">Privacy</a><a href="../../terms/">Terms</a><a href="../../disclaimer/">Disclaimer</a><a href="../../feed.xml">RSS</a></div>
+  </div>
+  <p class="legal">GTA6 PC is an unofficial fan site. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks are trademarks of Take-Two Interactive Software, Inc. Artwork credited to Rockstar Games is used for news reporting and commentary.</p>
+</div></footer>
+</body>
+</html>
