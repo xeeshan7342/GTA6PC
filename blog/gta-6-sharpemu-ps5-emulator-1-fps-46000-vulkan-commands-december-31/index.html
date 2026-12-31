@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SharpEmu Gets GTA 6 In-Game on PC at About 1 FPS, and 46,000 Vulkan Commands Explain Why</title>
+<meta name="description" content="A detailed SharpEmu test published December 21, 2026 reached GTA 6 gameplay on an RTX 4060 Ti at 0.7 to 1.6 FPS. The render thread was translating about 46,000 Vulkan commands per frame, and the tester estimates roughly 25 times more render thread throughput would be needed for 30 FPS.">
+<link rel="canonical" href="https://gta6pc.buzz/blog/gta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="GTA6 PC">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SharpEmu Gets GTA 6 In-Game on PC at About 1 FPS, and 46,000 Vulkan Commands Explain Why">
+<meta property="og:description" content="A detailed SharpEmu test published December 21, 2026 reached GTA 6 gameplay on an RTX 4060 Ti at 0.7 to 1.6 FPS. The render thread was translating about 46,000 Vulkan commands per frame, and the tester estimates roughly 25 times more render thread throughput would be needed for 30 FPS.">
+<meta property="og:url" content="https://gta6pc.buzz/blog/gta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31/">
+<meta property="og:image" content="https://gta6pc.buzz/assets/blog/gta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0f0b1e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="alternate" type="application/rss+xml" title="GTA6 PC news" href="https://gta6pc.buzz/feed.xml">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7088404924117690" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "SharpEmu Gets GTA 6 In-Game on PC at About 1 FPS, and 46,000 Vulkan Commands Explain Why", "description": "A detailed SharpEmu test published December 21, 2026 reached GTA 6 gameplay on an RTX 4060 Ti at 0.7 to 1.6 FPS. The render thread was translating about 46,000 Vulkan commands per frame, and the tester estimates roughly 25 times more render thread throughput would be needed for 30 FPS.", "image": ["https://gta6pc.buzz/assets/blog/gta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31.jpg"], "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "GTA6 PC Editorial", "url": "https://gta6pc.buzz/about/"}, "publisher": {"@type": "Organization", "name": "GTA6 PC", "url": "https://gta6pc.buzz"}, "mainEntityOfPage": "https://gta6pc.buzz/blog/gta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gta6pc.buzz/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://gta6pc.buzz/blog/"}, {"@type": "ListItem", "position": 3, "name": "Leaks & PC ports", "item": "https://gta6pc.buzz/blog/topic/leaks-and-ports/"}, {"@type": "ListItem", "position": 4, "name": "Can SharpEmu run GTA 6 on PC, and why is it stuck near 1 FPS?", "item": "https://gta6pc.buzz/blog/gta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can SharpEmu run GTA 6 on PC?", "acceptedAnswer": {"@type": "Answer", "text": "It can reach in-game rendering in one detailed test, but at 0.7 to 1.6 FPS with local changes, and other users report crashes. That is a milestone, not a playable way to play GTA 6 on PC."}}, {"@type": "Question", "name": "Why is GTA 6 so slow on SharpEmu?", "acceptedAnswer": {"@type": "Answer", "text": "The render thread is 100 percent busy translating about 46,000 Vulkan commands per frame, including about 17,000 descriptor preparations. The GPU is only about 23 to 27 percent busy, so command translation on the CPU side is the main limit."}}, {"@type": "Question", "name": "How much faster would SharpEmu need to be for 30 FPS?", "acceptedAnswer": {"@type": "Answer", "text": "The tester estimates about 25 times more render thread throughput, plus much shorter GPU submissions. Spreading the work over all performance cores alone would not be enough."}}, {"@type": "Question", "name": "Does this mean an official PC version is close?", "acceptedAnswer": {"@type": "Answer", "text": "No. Rockstar has announced no PC version or date. Emulator progress and an official release are separate things, and neither confirms the other."}}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="../../" class="logo">GTA6<b>PC</b></a>
+  <div class="nav-links"><a href="../../">Home</a><a href="../" aria-current="page">Blog</a><a href="../../about/">About</a><a href="../../contact/">Contact</a></div>
+</div></nav>
+<main>
+<div class="narrow">
+  <div class="crumbs"><a href="../../">Home</a> / <a href="../">Blog</a> / <a href="../topic/leaks-and-ports/">Leaks & PC ports</a></div>
+  <article>
+    <header>
+      <div class="eyebrow">PS5 on PC</div>
+      <h1 class="display">Can SharpEmu run GTA 6 on PC, and why is it stuck near 1 FPS?</h1>
+      <div class="byline"><span>By <a href="../../about/">GTA6 PC Editorial</a></span><span>Published <time datetime="2026-12-31">December 31, 2026</time></span></div>
+      <p class="lede">PS5 emulation has crossed a real milestone with GTA 6: the game boots, shows the Rockstar intro and renders in-game on a PC. The same report that proves it also shows, in unusual detail, why playable is still a long way off.</p>
+    </header>
+    <figure class="hero-img"><img src="../../assets/blog/gta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31.jpg" alt="Poster about SharpEmu running GTA 6 in-game on PC at about 1 FPS" width="1600" height="900" onerror="this.closest('figure').remove()"><figcaption>Graphic: GTA6 PC</figcaption></figure>
+    <div class="tldr"><strong class="t">Short answer</strong>SharpEmu can get GTA 6 <strong>in-game but unstable</strong> on PC, according to a detailed performance report published <strong>December 21, 2026</strong>. On an Intel Core i9-14900KF, an RTX 4060 Ti with 8 GB of VRAM and 64 GB of RAM, a locally rebuilt SharpEmu reached <strong>0.7 to 1.6 FPS</strong>. The render thread was <strong>100 percent busy</strong> translating roughly <strong>46,000 Vulkan commands per guest frame</strong>, with some GPU submissions taking up to about 450 milliseconds. The tester estimates <strong>about 25 times</strong> more render thread throughput, plus much shorter GPU submissions, would be needed for 30 FPS. This is not a playable route today, and Rockstar has announced <strong>no official PC version</strong>.</div>
+    <div class="prose">
+      
+<h2>What the SharpEmu test actually showed</h2>
+<p>The report was filed on the SharpEmu project tracker on December 21, 2026, under the title of a performance investigation for Grand Theft Auto VI, title ID PPSA38500, game version 01.002.001. Its status line is honest: in-game but unstable. The tester used a locally rebuilt SharpEmu v0.0.9-violet with a set of experiments applied, and also tried the official v0.0.9 build and a v0.0.10-obsidian build. The PC was strong on CPU and memory, with an Intel Core i9-14900KF and 64 GB of RAM, and mid-range on graphics, with an NVIDIA GeForce RTX 4060 Ti carrying 8 GB of VRAM. The game sat on an NVMe SSD, which turned out to matter a great deal.</p>
+<p>After storage, shader compilation and VRAM bottlenecks were removed on the host side, six consecutive five-second windows of in-game rendering measured between 0.7 and 1.6 frames per second. A separate timeline summary of the PS5 emulator scene describes the same result in plain terms: a modified SharpEmu build shows the Rockstar intro and gets in-game at about 0.7 to 1.6 FPS on an RTX 4060 Ti, while other users still report crashes. That second description matters, because it keeps the claim at the right size. One tester, with local changes, reached gameplay. That is not the same as SharpEmu supporting GTA 6 for everyone who downloads it.</p>
+<h2>The bottleneck is command translation, not the graphics card</h2>
+<p>The most useful part of the report is where the time goes. The render thread never idled in the measured windows. It was translating roughly 46,000 Vulkan commands per guest frame, including about 17,000 descriptor preparations and about 2,600 command dispatch translations per frame. GPU busy time was only about 23 to 27 percent, which tells you the graphics card was often waiting on the CPU side of the emulator rather than struggling to draw. Individual GPU submissions took up to about 201 and 446 milliseconds in the counters, which is why the tester pairs two requirements together: far more render thread throughput and much shorter GPU submissions.</p>
+<p>The arithmetic is blunt. At about 1.2 FPS, the render thread spends roughly 0.8 seconds of CPU time per guest frame on translation and recording alone. Reaching 30 FPS would need about 25 times that throughput, and the tester warns that spreading the render thread over all performance cores would not be enough on its own. The suggested levers are specific rather than hopeful: move more work to render workers, reuse descriptors across identical draws, and shorten the long GPU submissions. Descriptor preparation took 12 to 22 percent of the measured time and queue relay took 7 to 14 percent, so those are named as the largest CPU phases to attack first.</p>
+<div class="table-wrap"><table>
+<tr><th>Measurement</th><th>Reported figure</th></tr>
+<tr><td><strong>Frame rate in-game</strong></td><td>0.7 to 1.6 FPS across six five-second windows</td></tr>
+<tr><td><strong>Vulkan commands</strong></td><td>About 46,000 per guest frame</td></tr>
+<tr><td><strong>Descriptor preparations</strong></td><td>About 17,000 per guest frame</td></tr>
+<tr><td><strong>GPU busy time</strong></td><td>About 23 to 27 percent, so the GPU often waits</td></tr>
+<tr><td><strong>Longest GPU submissions</strong></td><td>About 201 and 446 milliseconds</td></tr>
+<tr><td><strong>Estimated gap to 30 FPS</strong></td><td>About 25 times render thread throughput, plus shorter submissions</td></tr>
+</table></div>
+<h2>The fixes that got it this far are instructive</h2>
+<p>Before the render thread became the limit, three other walls had to come down, and each one says something about what PS5 emulation demands from a PC. Storage came first. On a SATA hard disk, read latency averaged between about 1.3 and 9.2 seconds, with peaks above 16 seconds, because GTA 6 issues thousands of small random reads. Moving the game to an NVMe SSD dropped average latency to about 38 milliseconds. The tester suggests the emulator documentation should simply say an SSD is required for large PS5 titles, and that is fair advice for any reader comparing emulator reports.</p>
+<p>Shader prewarm came next. With the default worker count, prewarming more than 2,250 cached programs took minutes and overlapped gameplay. Raising the worker count to 16 finished prewarm in about 24 seconds. Disabling prewarm entirely made things worse, with severe stutter while pipelines compiled in-game. VRAM was the third wall: the emulator reported a 4K output to the game, GTA 6 sized its output for 4K, and VRAM peaked at 7.9 of 8 GB on the RTX 4060 Ti. A display override that reports 1080p or 1440p instead let the game present 1920 by 1080 frames with lower memory use. None of these fixes made the game playable. Together, they removed every excuse except the real one.</p>
+<h2>How this sits next to AnyPS5 and KytyPS5</h2>
+<p>SharpEmu is one of three serious PS5-on-PC routes, and the honest comparison is that all three are far from playable for this game. Contributors on experimental AnyPS5 branches reached player movement in early December at about two seconds per frame on an RTX 4090, and the tester with the fastest reported AnyPS5 result, close to 6 FPS, stopped work on December 22 and said playable speed would need changes the project does not allow. KytyPS5 users have reported the logo and first menus followed by a black screen or a crash. Our <a href="../gta-6-pc-emulator/">GTA 6 PC emulator status guide</a> keeps those three routes side by side, and our <a href="../anyps5-gta-6-pc/">AnyPS5 tracker</a> covers the relinker approach in more depth.</p>
+<p>There are also smaller signs of how early this is. No audio was heard in the SharpEmu test, and the tester did not investigate it given the frame rate. A newer build crashed once on a hard disk and recompiled every shader on SSD because its caches were not picked up from the older version. These are normal emulator growing pains, but they underline the distance between a performance investigation and a product. Emulators also never include games, and this site does not link to game files or explain how to obtain them. Any page offering a ready GTA 6 emulator download with the game inside is a scam risk, as our <a href="../gta-6-pc-download-scams/">download scam guide</a> explains.</p>
+<h2>What to watch, and what not to expect</h2>
+<p>The value of this report is that it replaces vibes with a number. PS5 emulation of GTA 6 is no longer blocked only by access or by crashes. It is blocked by a measurable translation cost, and the people working on it can now argue about descriptor reuse and render workers instead of guessing. If a future SharpEmu release claims a big GTA 6 gain, the figure to look for is commands translated per frame and render thread time, not a cherry-picked screenshot. A jump from 1 FPS to 3 FPS would be real progress and still unplayable, and both halves of that sentence should survive any headline.</p>
+<p>The official position is unchanged. GTA 6 launched on November 19, 2026 for PlayStation 5 and Xbox Series X and S. Rockstar has announced no PC version, date, store page or system requirements, and the reported early 2027 window remains unconfirmed, as our <a href="../gta-6-pc-release-date/">PC release date tracker</a> sets out. SharpEmu reaching gameplay at about 1 FPS is a genuine engineering milestone. It is also, by its own measurements, roughly 25 times too slow on the thread that matters most. Both facts belong in the same story.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can SharpEmu run GTA 6 on PC?</h3>
+<p>It can reach in-game rendering in one detailed test, but at 0.7 to 1.6 FPS with local changes, and other users report crashes. That is a milestone, not a playable way to play GTA 6 on PC.</p>
+<h3>Why is GTA 6 so slow on SharpEmu?</h3>
+<p>The render thread is 100 percent busy translating about 46,000 Vulkan commands per frame, including about 17,000 descriptor preparations. The GPU is only about 23 to 27 percent busy, so command translation on the CPU side is the main limit.</p>
+<h3>How much faster would SharpEmu need to be for 30 FPS?</h3>
+<p>The tester estimates about 25 times more render thread throughput, plus much shorter GPU submissions. Spreading the work over all performance cores alone would not be enough.</p>
+<h3>Does this mean an official PC version is close?</h3>
+<p>No. Rockstar has announced no PC version or date. Emulator progress and an official release are separate things, and neither confirms the other.</p>
+
+      <!-- Google AdSense: in-article ad unit can go here -->
+      <p class="updated">Last updated <time datetime="2026-12-31">December 31, 2026</time>. We update this page when Rockstar announces anything new.</p>
+      <div class="sources"><h2>Sources</h2><ul><li><a href="https://github.com/sharpemu/sharpemu/issues/1254" rel="noopener" target="_blank">SharpEmu issue 1254: GTA VI performance investigation and measurements</a></li><li><a href="https://recompsoftware.com/gta-6-pc/" rel="noopener" target="_blank">RecompSoftware: GTA 6 on PC timeline, December 21 emulator entry</a></li></ul></div>
+      <div class="share"><span>Share</span><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31%2F&text=SharpEmu%20Gets%20GTA%206%20In-Game%20on%20PC%20at%20About%201%20FPS%2C%20and%2046%2C000%20Vulkan%20Commands%20Explain%20Why" target="_blank" rel="noopener nofollow">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31%2F" target="_blank" rel="noopener nofollow">Facebook</a><a href="https://api.whatsapp.com/send?text=SharpEmu%20Gets%20GTA%206%20In-Game%20on%20PC%20at%20About%201%20FPS%2C%20and%2046%2C000%20Vulkan%20Commands%20Explain%20Why%20https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31%2F" target="_blank" rel="noopener nofollow">WhatsApp</a><a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgta6pc.buzz%2Fblog%2Fgta-6-sharpemu-ps5-emulator-1-fps-46000-vulkan-commands-december-31%2F&title=SharpEmu%20Gets%20GTA%206%20In-Game%20on%20PC%20at%20About%201%20FPS%2C%20and%2046%2C000%20Vulkan%20Commands%20Explain%20Why" target="_blank" rel="noopener nofollow">Reddit</a></div>
+    </div>
+  </article>
+</div>
+<div class="wrap related"><h2>More GTA 6 PC news</h2><div class="grid" style="padding-bottom:0"><a class="card" href="../blog/gta-6-pc-emulator/">
+  <div class="thumb"><img src="../../assets/blog/gta-6-pc-emulator.jpg" alt="" loading="lazy" onerror="this.remove()"><span>PC emulator</span></div>
+  <div class="body"><div class="meta">Emulators · November 23, 2026</div><h2>GTA 6 PC Emulator: Can a PS5 or Xbox Emulator Run It?</h2><p>No PS5 or Xbox Series emulator can run GTA 6 today. Here is what AnyPS5, KytyPS5 and the other projects can actually do, why GTA 6 is blocked at the first step, and how to judge the next claim.</p></div>
+</a><a class="card" href="../blog/anyps5-gta-6-pc/">
+  <div class="thumb"><img src="../../assets/blog/anyps5-gta-6-pc.jpg" alt="" loading="lazy" onerror="this.remove()"><span>AnyPS5 & GTA 6</span></div>
+  <div class="body"><div class="meta">Trending · November 23, 2026</div><h2>AnyPS5 and GTA 6: Can PS5 Games Run on PC Without an Emulator?</h2><p>AnyPS5 is an open-source project that turns PS5 games into native PC programs. Here's how it works, how far it's got, and why GTA 6 isn't running on it.</p></div>
+</a><a class="card" href="../blog/kytyps5-347-ps5-games-in-game-gta-6-emulator/">
+  <div class="thumb"><img src="../../assets/blog/kytyps5-347-ps5-games-in-game-gta-6-emulator.jpg" alt="" loading="lazy" onerror="this.remove()"><span>347 PS5 games in-game</span></div>
+  <div class="body"><div class="meta">PS5 on PC · December 13, 2026</div><h2>KytyPS5 Now Gets 347 PS5 Games In-Game. GTA 6 Is Still Not One of Them</h2><p>A December 12, 2026 tracker puts KytyPS5 at 347 PS5 games reaching in-game out of 543 tested, ahead of SharpEmu and AnyPS5 on breadth. GTA V on PS5 gets in-game, but GTA 6 cannot even be tested, and Rockstar has announced no PC version.</p></div>
+</a></div></div>
+</main>
+<footer><div class="wrap">
+  <div class="foot-top">
+    <div><a href="../../" class="logo">GTA6<b>PC</b></a><p>GTA 6 PC news, release info and guides · unofficial fan site</p></div>
+    <div class="foot-links"><a href="../../blog/">Blog</a><a href="../../blog/topic/">Topics</a><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy-policy/">Privacy</a><a href="../../terms/">Terms</a><a href="../../disclaimer/">Disclaimer</a><a href="../../feed.xml">RSS</a></div>
+  </div>
+  <p class="legal">GTA6 PC is an unofficial fan site. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks are trademarks of Take-Two Interactive Software, Inc. Artwork credited to Rockstar Games is used for news reporting and commentary.</p>
+</div></footer>
+</body>
+</html>
