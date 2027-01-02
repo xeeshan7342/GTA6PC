@@ -1,4 +1,4 @@
-POSTS_DAILY_20270102_B1 = [
+POSTS_DAILY_20270102_B2 = [
 dict(
 slug="gta-6-pc-port-cnf-2-0-42-fps-rtx-4070-no-keyboard-mouse-january-2",
 short="CNF 2.0 tests",
